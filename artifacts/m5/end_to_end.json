@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "command": "uv run pytest tests/test_end_to_end.py -v",
+  "seed": 1060,
+  "attempts_per_block": 2,
+  "test_bandwidth": 0.5,
+  "source_sha256": {
+    "configs/regimes.toml": "f2b2378a116f1be7ad8f517ee3412556ebc00efa93b401b1ed46d7e69376fc33",
+    "src/episodic_memory/__init__.py": "cdf90a89d8c83e58099ca95c75652e3f5e92d1c86fa5de15b24403fd4b33f27b",
+    "src/episodic_memory/adapters/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/adapters/lift/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/adapters/lift/context.py": "5c6492658c69cf78c77e4502b1922850d27a1dddadeccf98989590f1766a8ebb",
+    "src/episodic_memory/adapters/lift/env.py": "ac92ddd58cf77c9f4dc8ffddfa0e9d95708a7e45467a4ddc3ff96eab2ed5ede0",
+    "src/episodic_memory/adapters/lift/executor.py": "a9cf25089e4923cae9a8587a1f38993e62a711caec33805820b6a92ae85733c0",
+    "src/episodic_memory/adapters/lift/memory_schema.py": "fb31f1a87785db5b2506f9b76c4ba56f63e35f8c7627cf9f6567161be530fef8",
+    "src/episodic_memory/adapters/lift/outcome.py": "eeddfe014e711bf23c4a64611d4b0944c31219a5f3917992b693582e1191b815",
+    "src/episodic_memory/adapters/lift/physics.py": "d9ee62ee90b00339d50988f01583afb8d47335e7bd3176199166194fe5f11fc1",
+    "src/episodic_memory/adapters/lift/regimes.py": "58b6dc60c5b272c7bf2a201ea5fb7d476047a194f78eff752f0a0a9e081d8da2",
+    "src/episodic_memory/adapters/lift/runner.py": "edf20e536a4694a3f01251ef9386e78f949023e718760b4d5b80cebe60402128",
+    "src/episodic_memory/core/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/core/config.py": "344b55d1c6a5d8db8c710b5b61e45607f2e1a456e12b61f97873ece798e1076e",
+    "src/episodic_memory/core/critic.py": "9032484b6c29281d4218419f10f8025dc58e809f2affbfb0b48771786678dd74",
+    "src/episodic_memory/core/encoder.py": "88f911ac92ab8f96084161d04854d8644b1354a05d9648716b666d3d69850ee2",
+    "src/episodic_memory/core/errors.py": "28b3d8f5af20b7d9562866cf5678a094a11c67a53b9036be32e9079563a9f608",
+    "src/episodic_memory/core/evidence.py": "5830b54ca8e2fec4003ccd40a37b31307de5a05564a61f47083ba38aba7a69bc",
+    "src/episodic_memory/core/interfaces.py": "567d5ea7f14f43f05c6ebb848d68d209a99a2e026d97d1632643605ebdc16dbd",
+    "src/episodic_memory/core/memory.py": "7031af19641e7666e6c344b90114afe518e5f4e92cbbaaf456c326ce862345eb",
+    "src/episodic_memory/core/types.py": "513a4177aa7dae56b673826a1e09a7c098c61ef6579dc94e419b4b525b6c2ade",
+    "src/episodic_memory/evaluation/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/evaluation/bandwidth.py": "e055344dff734715ff644089cc44aaad12908802e9dc2d7e27a374d0aea4cae4",
+    "src/episodic_memory/evaluation/evidence_sources.py": "5854348f8f977a1e664cb91f8c43033bac8a287265c460916ff1ac35bc90f55b",
+    "src/episodic_memory/evaluation/export.py": "82f766287422dc15843ef0a30c4911cccb1a2d376627bfa96f0cf89d7f6c34ae",
+    "src/episodic_memory/evaluation/metrics.py": "222deae865b6ff633a083abfb49fd8c88f3e3066c4182ccbaef958a0b895ad06",
+    "src/episodic_memory/evaluation/report.py": "e402e4ba7e7fcd71708e54f734e93d0fe42c151519c8c12c82d8573165953d8c",
+    "src/episodic_memory/evaluation/runner.py": "d399b3a667385b1d5a759829ddaede33c8db280255651382a3e34ff3d0475053",
+    "src/episodic_memory/evaluation/scheduler.py": "63ff6f67fe81b2cb7b2700194e42af048e267fef7a36b4ea531036c81b1a278d",
+    "src/episodic_memory/evaluation/settings.py": "c007e121efce6f37ed88fa37e208cef39efa50f294d9cececf50dbcf2db86d7f",
+    "src/episodic_memory/policies/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/policies/calibration.py": "67e4cea82da1951879e7009db2e5ad253ea192ac6568be420c4b0e3641aaa94c",
+    "src/episodic_memory/policies/finish_rule.py": "aac2b24251c345aff5561e04a1527c6e1108baa75a88ceb6ab74cffa9365ac0e",
+    "src/episodic_memory/policies/scripted_grasp.py": "14b5764a1dee43cbe5695606f603c4936644994f8671d548618a63c0a0cad634",
+    "src/episodic_memory/storage/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/episodic_memory/storage/field_mapping.py": "c6726ab7a15c82c1a64a5fe9231f9c20f06eb66b71a17120a428dcd9e491e11e",
+    "src/episodic_memory/storage/schema.sql": "32a0487f38fda381ded5d763d4d5e340b84e742c82b002328ed8a6792a1dd129",
+    "src/episodic_memory/storage/sqlite_store.py": "27267f83995205a511c7334dcaf69dd2e4048b0e45382b19f8c1a5afa909a595",
+    "tests/lift_helpers.py": "a4c1261b82cf1832b5f7daddc6e67ea8341a6fc7648bb45bba95320c0b7a39d0",
+    "tests/test_end_to_end.py": "93cb80291bd21c0d6cd3444856ddf9b376588cafe3f6a3f90e3854d1885ef4ca"
+  },
+  "coverage": {
+    "glossy/cautious": 8,
+    "glossy/offset": 8,
+    "glossy/standard": 8,
+    "glossy/yaw": 8,
+    "matte/cautious": 8,
+    "matte/offset": 8,
+    "matte/standard": 8,
+    "matte/yaw": 8
+  },
+  "variants": {
+    "base": {
+      "decisions": 72,
+      "check_store_issues": [],
+      "calibration_labels": {
+        "glossy/cautious/success": 8,
+        "glossy/offset/drop_after_lift": 5,
+        "glossy/offset/slip_during_lift": 3,
+        "glossy/standard/drop_after_lift": 1,
+        "glossy/standard/slip_during_lift": 7,
+        "glossy/yaw/slip_during_lift": 8,
+        "matte/cautious/success": 8,
+        "matte/offset/success": 8,
+        "matte/standard/success": 8,
+        "matte/yaw/success": 8
+      },
+      "sources": {
+        "base": 8,
+        "calibration": 64
+      },
+      "online_overrides": 0,
+      "online_labels": {
+        "glossy/slip_during_lift": 4,
+        "matte/success": 4
+      },
+      "online_candidates": [
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "standard_0",
+          "base",
+          "slip_during_lift"
+        ],
+        [
+          "glossy",
+          "standard_0",
+          "base",
+          "slip_during_lift"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "standard_0",
+          "base",
+          "slip_during_lift"
+        ],
+        [
+          "glossy",
+          "standard_0",
+          "base",
+          "slip_during_lift"
+        ]
+      ]
+    },
+    "finish_rule": {
+      "decisions": 72,
+      "check_store_issues": [],
+      "calibration_labels": {
+        "glossy/cautious/success": 8,
+        "glossy/offset/drop_after_lift": 5,
+        "glossy/offset/slip_during_lift": 3,
+        "glossy/standard/drop_after_lift": 1,
+        "glossy/standard/slip_during_lift": 7,
+        "glossy/yaw/slip_during_lift": 8,
+        "matte/cautious/success": 8,
+        "matte/offset/success": 8,
+        "matte/standard/success": 8,
+        "matte/yaw/success": 8
+      },
+      "sources": {
+        "calibration": 64,
+        "rule": 8
+      },
+      "online_overrides": 0,
+      "online_labels": {
+        "glossy/success": 4,
+        "matte/success": 4
+      },
+      "online_candidates": [
+        [
+          "matte",
+          "standard_0",
+          "rule",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "rule",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "rule",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "rule",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "rule",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "rule",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "rule",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "rule",
+          "success"
+        ]
+      ]
+    },
+    "vector": {
+      "decisions": 72,
+      "check_store_issues": [],
+      "calibration_labels": {
+        "glossy/cautious/success": 8,
+        "glossy/offset/drop_after_lift": 5,
+        "glossy/offset/slip_during_lift": 3,
+        "glossy/standard/drop_after_lift": 1,
+        "glossy/standard/slip_during_lift": 7,
+        "glossy/yaw/slip_during_lift": 8,
+        "matte/cautious/success": 8,
+        "matte/offset/success": 8,
+        "matte/standard/success": 8,
+        "matte/yaw/success": 8
+      },
+      "sources": {
+        "base": 4,
+        "calibration": 64,
+        "memory": 4
+      },
+      "online_overrides": 4,
+      "online_labels": {
+        "glossy/success": 4,
+        "matte/success": 4
+      },
+      "online_candidates": [
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ]
+      ]
+    },
+    "flat": {
+      "decisions": 72,
+      "check_store_issues": [],
+      "calibration_labels": {
+        "glossy/cautious/success": 8,
+        "glossy/offset/drop_after_lift": 5,
+        "glossy/offset/slip_during_lift": 3,
+        "glossy/standard/drop_after_lift": 1,
+        "glossy/standard/slip_during_lift": 7,
+        "glossy/yaw/slip_during_lift": 8,
+        "matte/cautious/success": 8,
+        "matte/offset/success": 8,
+        "matte/standard/success": 8,
+        "matte/yaw/success": 8
+      },
+      "sources": {
+        "base": 4,
+        "calibration": 64,
+        "memory": 4
+      },
+      "online_overrides": 4,
+      "online_labels": {
+        "glossy/success": 4,
+        "matte/success": 4
+      },
+      "online_candidates": [
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ]
+      ]
+    },
+    "graph": {
+      "decisions": 72,
+      "check_store_issues": [],
+      "calibration_labels": {
+        "glossy/cautious/success": 8,
+        "glossy/offset/drop_after_lift": 5,
+        "glossy/offset/slip_during_lift": 3,
+        "glossy/standard/drop_after_lift": 1,
+        "glossy/standard/slip_during_lift": 7,
+        "glossy/yaw/slip_during_lift": 8,
+        "matte/cautious/success": 8,
+        "matte/offset/success": 8,
+        "matte/standard/success": 8,
+        "matte/yaw/success": 8
+      },
+      "sources": {
+        "base": 4,
+        "calibration": 64,
+        "memory": 4
+      },
+      "online_overrides": 4,
+      "online_labels": {
+        "glossy/success": 4,
+        "matte/success": 4
+      },
+      "online_candidates": [
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "matte",
+          "standard_0",
+          "base",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ],
+        [
+          "glossy",
+          "cautious_0",
+          "memory",
+          "success"
+        ]
+      ]
+    }
+  }
+}
