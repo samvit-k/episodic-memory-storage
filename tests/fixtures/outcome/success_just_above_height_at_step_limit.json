@@ -1,0 +1,28 @@
+{
+  "expected_label": "success",
+  "expected_grasp_established": true,
+  "expected_return": 0.95,
+  "reason": "Boundary: every HOLD row is at 0.0401 m, just above 0.04, and every phase uses its full limit. 80+40+60+20+30+250+20 = 500 rows, time 1, height 0.0401/0.04 clipped to 1. 0.95 + 0.05*1 - 0.05*1 = 0.95.",
+  "params": {
+    "offset_x_m": 0.0,
+    "offset_y_m": 0.0,
+    "yaw_rad": 0.0,
+    "approach_height_m": 0.1,
+    "descend_speed_m": 0.04,
+    "close_dwell_steps": 30,
+    "lift_speed_m": 0.01,
+    "lift_height_m": 0.06,
+    "hold_steps": 20
+  },
+  "end_reason": "completed",
+  "segments": [
+    {"phase": "pregrasp", "steps": 80, "left": false, "right": false, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "align", "steps": 40, "left": false, "right": false, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "descend", "steps": 60, "left": false, "right": false, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "close", "steps": 19, "left": false, "right": false, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "close", "steps": 1, "left": true, "right": true, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "dwell", "steps": 30, "left": true, "right": true, "collision": false, "height_start_m": 0.022, "height_end_m": 0.022},
+    {"phase": "lift", "steps": 250, "left": true, "right": true, "collision": false, "height_start_m": 0.022, "height_end_m": 0.0401},
+    {"phase": "hold", "steps": 20, "left": true, "right": true, "collision": false, "height_start_m": 0.0401, "height_end_m": 0.0401}
+  ]
+}
