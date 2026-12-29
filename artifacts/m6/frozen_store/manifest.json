@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "command": "uv run python -m episodic_memory.evaluation.runner --config configs/eval_final.toml --build-frozen-store",
+ "commit": "2af286c51fe5b4d500d2373007d3ee3de54166b9",
+ "versions": {
+  "python": "3.11.16",
+  "sqlite": "3.53.1",
+  "episodic-memory": "0.1.0",
+  "numpy": "1.26.4",
+  "robosuite": "1.5.2",
+  "mujoco": "3.3.0",
+  "platform": "Darwin-arm64"
+ },
+ "source_sha256": "720fb0c297f1f5effabe39d9c4b4a4ce6e0b4f8e9ef490cab2f1d1dc71802ffd",
+ "regimes_sha256": "f2b2378a116f1be7ad8f517ee3412556ebc00efa93b401b1ed46d7e69376fc33",
+ "seeds": [
+  1010,
+  1011,
+  1012,
+  1013,
+  1014
+ ],
+ "source_runs": [
+  "m6-frozen-store/base/seed-1010",
+  "m6-frozen-store/base/seed-1011",
+  "m6-frozen-store/base/seed-1012",
+  "m6-frozen-store/base/seed-1013",
+  "m6-frozen-store/base/seed-1014"
+ ],
+ "records": 320,
+ "records_per_cell": {
+  "matte/standard": 40,
+  "matte/offset": 40,
+  "matte/yaw": 40,
+  "matte/cautious": 40,
+  "glossy/standard": 40,
+  "glossy/offset": 40,
+  "glossy/yaw": 40,
+  "glossy/cautious": 40
+ },
+ "sha256": "f08b894ed9fab72191da9fe5bfc3e31d915e02214491e01275a5f06ed52dc96a"
+}

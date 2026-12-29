@@ -1,0 +1,37 @@
+{
+ "schema_version": 1,
+ "seed": 3004,
+ "run_sha256": "991b94956bb9740b7d9772ffb65886af7a0ce7497f1a63b7b72095f7b9cc05f9",
+ "files": {
+  "attempts.csv": "a776f115c7a0e7a34a50c14104fe13cbc8284ad87fdf88f7323481f99f60afec",
+  "overrides.csv": "2041440598140eb54d7b5217bb74957a338ad467a45f9b8b93b26e839f72d297",
+  "calibration.csv": "499c390a8fdd9c121f5e6ee8ec1a146aa0f733932373e62259667c6207ad427b",
+  "timings.csv": "a122373953377a73f29580497425f3825bc599c83470f0594e96fe4a4a10b2d0",
+  "runs.csv": "7cd312f569416b054fc4264c5ef50c306e7b032d91ef51c474d57a9f8fd5e65e"
+ },
+ "databases": {
+  "online-base.sqlite": "db324fb3b46a81f4fae9a6e87d31337549a325e7581c753a23c8a402d702f463",
+  "online-finish_rule.sqlite": "c774d38928ab17d2fa1cc6cd93460dc1c1a12e32445404690cf9183353ff32e9",
+  "online-vector.sqlite": "77cce5b8070a27a9216698bd4be944ad402c433c0115222e6490604e1ee9f79a",
+  "online-flat.sqlite": "26f5551356845b09d83f2b2192640a4afe36e816bd159fd30f903c2dd75d4775",
+  "online-graph.sqlite": "e881029ec32d28c2433ef69f4114f2ab377bb97a48744d4eb7deb5e22d395b60",
+  "online-no_finish.sqlite": "c739e87aad9da502c29f4b8dae3f1ed3b7ed4d81b1d969d90bfee8aa47021b74",
+  "online-no_recent_history.sqlite": "3846889216add6ecb10677979a47b57f8f4ff3d841c2e644e890e14b80e890cf",
+  "online-shuffled_memory.sqlite": "014e1bbb32ff5681f45918efdc4621170f40882ee1b8ae4d188e24e9bb2deeb4",
+  "online-no_calibration.sqlite": "2e720ab5483da56e7a89136b9f7abbd32fd14b67cd06f902f47ed3cc6f01cf50",
+  "online-critic_return_only.sqlite": "5a49e1e9c7023e4f7bd8a51b27d74a4ded908c6ec0d99326472fbf7b3021561f",
+  "online-critic_risk_only.sqlite": "c42f5c6e9c1974086cf400b33fbe07de2254181e2209a2e9906abfef66b6ce23",
+  "frozen-vector.sqlite": "dbb98f38136ca7bf1aae9b48a96ddc6f9ff4098aaa568f01485edca292321d6a",
+  "frozen-flat.sqlite": "28610ad30b1ddf3a3e6f5fe7f5f4f813fb6064b0ff111119f50fdd152cddab37",
+  "frozen-graph.sqlite": "c8efce283d1f063e127b0ed1370050921d45a393be531bb03acd6d145ba20bb8"
+ },
+ "frozen_store_sha256": {
+  "before": "f08b894ed9fab72191da9fe5bfc3e31d915e02214491e01275a5f06ed52dc96a",
+  "after": "f08b894ed9fab72191da9fe5bfc3e31d915e02214491e01275a5f06ed52dc96a"
+ },
+ "frozen_store_bytes": 6701594,
+ "command": "uv run python -m episodic_memory.evaluation.runner --config configs/eval_final.toml --final",
+ "started_at": "2026-12-29T05:48:10.879144+00:00",
+ "finished_at": "2026-12-29T05:59:00.159625+00:00",
+ "wall_s": 649.2843608749099
+}

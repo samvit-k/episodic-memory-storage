@@ -1,0 +1,1486 @@
+track,condition,minus_track,minus_condition,metric,n,mean,low,high,degenerate,wording
+online,base,,,success_rate,20,0.5,0.5,0.5,1,
+online,base,,,success_matte,20,1.0,1.0,1.0,1,
+online,base,,,success_glossy,20,0.0,0.0,0.0,1,
+online,base,,,success_block_1,20,1.0,1.0,1.0,1,
+online,base,,,success_block_2,20,0.0,0.0,0.0,1,
+online,base,,,success_block_3,20,1.0,1.0,1.0,1,
+online,base,,,success_block_4,20,0.0,0.0,0.0,1,
+online,base,,,repeated_slips,20,37.9,37.05,38.65,0,
+online,base,,,repeated_slips_block_4,20,18.9,18.55,19.25,0,
+online,base,,,glossy_failures,20,40.0,40.0,40.0,1,
+online,base,,,attempts_to_recovery,20,20.0,20.0,20.0,1,
+online,base,,,recovery_censored_blocks,20,2.0,2.0,2.0,1,
+online,base,,,return_mean,20,0.46384898023616594,0.4628735795920763,0.464704916768993,0,
+online,base,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,base,,,return_glossy,20,-0.06419591452766829,-0.0661413261685491,-0.062495490062435204,0,
+online,base,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,base,,,override_rate,0,,,,0,
+online,base,,,correct_override_rate,0,,,,0,
+online,base,,,harmful_override_rate,0,,,,0,
+online,base,,,false_veto_rate,0,,,,0,
+online,base,,,abstention_rate,0,,,,0,
+online,base,,,retrieval_precision,0,,,,0,
+online,base,,,failure_recall,0,,,,0,
+online,base,,,success_recall,0,,,,0,
+online,base,,,evidence_count,0,,,,0,
+online,base,,,evidence_weight,0,,,,0,
+online,base,,,filled_weight,0,,,,0,
+online,base,,,rerank_p50_ms,20,0.2546531381085515,0.24866879830369726,0.26072818523971364,0,
+online,base,,,rerank_p95_ms,20,0.2974650589749217,0.28537961741676554,0.31186617896310054,0,
+online,base,,,write_p50_ms,20,3.7913583335466683,3.7031609591213055,3.8763721147552133,0,
+online,base,,,write_p95_ms,20,4.674666782375425,4.423679485160392,4.962727935402654,0,
+online,base,,,storage_bytes,20,2883539.0,2877854.195,2889367.425,0,
+online,base,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_rate,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_matte,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_glossy,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_block_1,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_block_2,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_block_3,20,1.0,1.0,1.0,1,
+online,finish_rule,,,success_block_4,20,1.0,1.0,1.0,1,
+online,finish_rule,,,repeated_slips,20,0.0,0.0,0.0,1,
+online,finish_rule,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+online,finish_rule,,,glossy_failures,20,0.0,0.0,0.0,1,
+online,finish_rule,,,attempts_to_recovery,20,0.0,0.0,0.0,1,
+online,finish_rule,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,finish_rule,,,return_mean,20,0.9869781875000001,0.9869340625000002,0.9870216265624999,0,
+online,finish_rule,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,finish_rule,,,return_glossy,20,0.9820624999999998,0.9820073718749996,0.982118,0,
+online,finish_rule,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,finish_rule,,,override_rate,0,,,,0,
+online,finish_rule,,,correct_override_rate,0,,,,0,
+online,finish_rule,,,harmful_override_rate,0,,,,0,
+online,finish_rule,,,false_veto_rate,0,,,,0,
+online,finish_rule,,,abstention_rate,0,,,,0,
+online,finish_rule,,,retrieval_precision,0,,,,0,
+online,finish_rule,,,failure_recall,0,,,,0,
+online,finish_rule,,,success_recall,0,,,,0,
+online,finish_rule,,,evidence_count,0,,,,0,
+online,finish_rule,,,evidence_weight,0,,,,0,
+online,finish_rule,,,filled_weight,0,,,,0,
+online,finish_rule,,,rerank_p50_ms,20,0.2587343333289027,0.2523008594289422,0.2651740226428956,0,
+online,finish_rule,,,rerank_p95_ms,20,0.2926821121945977,0.2814758701133542,0.30656653209007345,0,
+online,finish_rule,,,write_p50_ms,20,4.243985307402909,4.124408861098345,4.36680776940193,0,
+online,finish_rule,,,write_p95_ms,20,5.203716479009017,5.001572627515998,5.43422793209902,0,
+online,finish_rule,,,storage_bytes,20,3388445.7,3382199.1475,3395011.145,0,
+online,finish_rule,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,vector,,,success_rate,20,0.99,0.9862500000000001,0.99375,0,
+online,vector,,,success_matte,20,1.0,1.0,1.0,1,
+online,vector,,,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,
+online,vector,,,success_block_1,20,1.0,1.0,1.0,1,
+online,vector,,,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,
+online,vector,,,success_block_3,20,1.0,1.0,1.0,1,
+online,vector,,,success_block_4,20,0.9925,0.985,1.0,0,
+online,vector,,,repeated_slips,20,0.75,0.5,1.0,0,
+online,vector,,,repeated_slips_block_4,20,0.1,0.0,0.25,0,
+online,vector,,,glossy_failures,20,0.8,0.5,1.1,0,
+online,vector,,,attempts_to_recovery,20,0.1,0.025,0.2,0,
+online,vector,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,vector,,,return_mean,20,0.9765087946528309,0.9725583189878059,0.9804217543624799,0,
+online,vector,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,vector,,,return_glossy,20,0.9611237143056615,0.9532358263846764,0.9689348497617025,0,
+online,vector,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,vector,,,override_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,
+online,vector,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,vector,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,vector,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,vector,,,abstention_rate,20,0.009375000000000003,0.00625,0.012500000000000002,0,
+online,vector,,,retrieval_precision,20,0.6148242187499999,0.6133886718750001,0.6162988281249999,0,
+online,vector,,,failure_recall,20,1.0,1.0,1.0,1,
+online,vector,,,success_recall,20,1.0,1.0,1.0,1,
+online,vector,,,evidence_count,20,16.0,16.0,16.0,1,
+online,vector,,,evidence_weight,20,5.011225374314071,4.9565837115679034,5.069135095743774,0,
+online,vector,,,filled_weight,20,0.0,0.0,0.0,1,
+online,vector,,,rerank_p50_ms,20,1.9839760148897767,1.9627332451636903,2.0046550073311664,0,
+online,vector,,,rerank_p95_ms,20,2.126739874947816,2.0923517204937525,2.1639893209794536,0,
+online,vector,,,write_p50_ms,20,4.6870270278304815,4.574271696037613,4.797353459580336,0,
+online,vector,,,write_p95_ms,20,5.579382382566109,5.447163230943261,5.723599805234699,0,
+online,vector,,,storage_bytes,20,5354795.9,5347543.68125,5362119.41375,0,
+online,vector,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,flat,,,success_rate,20,0.99,0.9862500000000001,0.99375,0,
+online,flat,,,success_matte,20,1.0,1.0,1.0,1,
+online,flat,,,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,
+online,flat,,,success_block_1,20,1.0,1.0,1.0,1,
+online,flat,,,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,
+online,flat,,,success_block_3,20,1.0,1.0,1.0,1,
+online,flat,,,success_block_4,20,0.9925,0.985,1.0,0,
+online,flat,,,repeated_slips,20,0.75,0.5,1.0,0,
+online,flat,,,repeated_slips_block_4,20,0.1,0.0,0.25,0,
+online,flat,,,glossy_failures,20,0.8,0.5,1.1,0,
+online,flat,,,attempts_to_recovery,20,0.1,0.025,0.2,0,
+online,flat,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,flat,,,return_mean,20,0.9765087946528309,0.9725583189878059,0.9804217543624799,0,
+online,flat,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,flat,,,return_glossy,20,0.9611237143056615,0.9532358263846764,0.9689348497617025,0,
+online,flat,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,flat,,,override_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,
+online,flat,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,flat,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,flat,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,flat,,,abstention_rate,20,0.010000000000000002,0.00625,0.014375000000000002,0,
+online,flat,,,retrieval_precision,20,1.0,1.0,1.0,1,
+online,flat,,,failure_recall,20,1.0,1.0,1.0,1,
+online,flat,,,success_recall,20,1.0,1.0,1.0,1,
+online,flat,,,evidence_count,20,9.837187499999999,9.814218750000002,9.860781249999999,0,
+online,flat,,,evidence_weight,20,4.9322320034297835,4.8797880118202395,4.987156722545721,0,
+online,flat,,,filled_weight,20,0.2744288054387095,0.27143993590304133,0.2776233172355934,0,
+online,flat,,,rerank_p50_ms,20,2.127028093673289,2.1025870024459437,2.1512970110052265,0,
+online,flat,,,rerank_p95_ms,20,2.3727706109639257,2.3293344111007173,2.415348481241381,0,
+online,flat,,,write_p50_ms,20,4.526545782573521,4.4076703558675945,4.6473471145145595,0,
+online,flat,,,write_p95_ms,20,5.516941687092185,5.337586601410294,5.707986896450166,0,
+online,flat,,,storage_bytes,20,4732408.7,4725220.9175,4739615.4,0,
+online,flat,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,graph,,,success_rate,20,0.99,0.9862500000000001,0.99375,0,
+online,graph,,,success_matte,20,1.0,1.0,1.0,1,
+online,graph,,,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,
+online,graph,,,success_block_1,20,1.0,1.0,1.0,1,
+online,graph,,,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,
+online,graph,,,success_block_3,20,1.0,1.0,1.0,1,
+online,graph,,,success_block_4,20,0.9925,0.985,1.0,0,
+online,graph,,,repeated_slips,20,0.75,0.5,1.0,0,
+online,graph,,,repeated_slips_block_4,20,0.1,0.0,0.25,0,
+online,graph,,,glossy_failures,20,0.8,0.5,1.1,0,
+online,graph,,,attempts_to_recovery,20,0.1,0.025,0.2,0,
+online,graph,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,graph,,,return_mean,20,0.9765087946528309,0.9725583189878059,0.9804217543624799,0,
+online,graph,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,graph,,,return_glossy,20,0.9611237143056615,0.9532358263846764,0.9689348497617025,0,
+online,graph,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,graph,,,override_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,
+online,graph,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,graph,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,graph,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,graph,,,abstention_rate,20,0.010000000000000002,0.00625,0.014375000000000002,0,
+online,graph,,,retrieval_precision,20,0.6148242187499999,0.6133886718750001,0.6162988281249999,0,
+online,graph,,,failure_recall,20,1.0,1.0,1.0,1,
+online,graph,,,success_recall,20,1.0,1.0,1.0,1,
+online,graph,,,evidence_count,20,16.0,16.0,16.0,1,
+online,graph,,,evidence_weight,20,4.9322321075415285,4.879788114393494,4.987156827579182,0,
+online,graph,,,filled_weight,20,0.27442890955045446,0.2714400407637726,0.2776234204371206,0,
+online,graph,,,rerank_p50_ms,20,7.178313657641411,7.099773597437888,7.26456089381827,0,
+online,graph,,,rerank_p95_ms,20,8.927251634886488,8.769530898658559,9.156581426330376,0,
+online,graph,,,write_p50_ms,20,6.635689584072679,6.492035616829526,6.776598695141729,0,
+online,graph,,,write_p95_ms,20,7.61519388994202,7.39510359117412,7.867079398536589,0,
+online,graph,,,storage_bytes,20,8244728.7,8232003.6675,8259253.9625,0,
+online,graph,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,no_finish,,,success_rate,20,0.99875,0.9962500000000001,1.0,0,
+online,no_finish,,,success_matte,20,1.0,1.0,1.0,1,
+online,no_finish,,,success_glossy,20,0.9974999999999999,0.9924999999999999,1.0,0,
+online,no_finish,,,success_block_1,20,1.0,1.0,1.0,1,
+online,no_finish,,,success_block_2,20,0.9949999999999999,0.985,1.0,0,
+online,no_finish,,,success_block_3,20,1.0,1.0,1.0,1,
+online,no_finish,,,success_block_4,20,1.0,1.0,1.0,1,
+online,no_finish,,,repeated_slips,20,0.1,0.0,0.3,0,
+online,no_finish,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+online,no_finish,,,glossy_failures,20,0.1,0.0,0.3,0,
+online,no_finish,,,attempts_to_recovery,20,0.0,0.0,0.0,1,
+online,no_finish,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,no_finish,,,return_mean,20,0.9836708373821503,0.9810560683964509,0.9850027515625002,0,
+online,no_finish,,,return_matte,20,0.9878795,0.98782675,0.9879312500000001,0,
+online,no_finish,,,return_glossy,20,0.9794621747643004,0.9742417492929017,0.9821029999999998,0,
+online,no_finish,,,steps_matte,20,121.205,120.6875,121.7325,0,
+online,no_finish,,,override_rate,20,0.9974999999999999,0.9924999999999999,1.0,0,
+online,no_finish,,,correct_override_rate,20,0.5,0.5,0.5,1,
+online,no_finish,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,no_finish,,,false_veto_rate,20,0.9974999999999999,0.9924999999999999,1.0,0,
+online,no_finish,,,abstention_rate,20,0.000625,0.0,0.0018750000000000004,0,
+online,no_finish,,,retrieval_precision,20,0.5040397135416668,0.502900390625,0.5052637532552086,0,
+online,no_finish,,,failure_recall,20,0.9967279174725985,0.990183752417795,1.0,0,
+online,no_finish,,,success_recall,20,0.746828633647372,0.7436413323303873,0.7500770679581796,0,
+online,no_finish,,,evidence_count,20,16.0,16.0,16.0,1,
+online,no_finish,,,evidence_weight,20,6.49842104590096,6.427356161701308,6.564724092139155,0,
+online,no_finish,,,filled_weight,20,0.8496607443400703,0.8288084261476699,0.8692812786016619,0,
+online,no_finish,,,rerank_p50_ms,20,7.220596889965236,7.168979513226077,7.275231561798137,0,
+online,no_finish,,,rerank_p95_ms,20,9.105457781115547,9.046208789251978,9.16539305538754,0,
+online,no_finish,,,write_p50_ms,20,7.072690618224442,6.9324472767766565,7.208269552793354,0,
+online,no_finish,,,write_p95_ms,20,7.975212873425335,7.7381282052374445,8.249811087734997,0,
+online,no_finish,,,storage_bytes,20,8894567.45,8872961.799999999,8913748.845,0,
+online,no_finish,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,success_rate,20,0.999375,0.9981249999999999,1.0,0,
+online,no_recent_history,,,success_matte,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,success_glossy,20,0.99875,0.9962500000000001,1.0,0,
+online,no_recent_history,,,success_block_1,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,success_block_2,20,0.9974999999999999,0.9924999999999999,1.0,0,
+online,no_recent_history,,,success_block_3,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,success_block_4,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,repeated_slips,20,0.05,0.0,0.15,0,
+online,no_recent_history,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+online,no_recent_history,,,glossy_failures,20,0.05,0.0,0.15,0,
+online,no_recent_history,,,attempts_to_recovery,20,0.025,0.0,0.075,0,
+online,no_recent_history,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,no_recent_history,,,return_mean,20,0.9863290625000001,0.9850102484375,0.9870131265625002,0,
+online,no_recent_history,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,no_recent_history,,,return_glossy,20,0.9807642499999998,0.9781412499999999,0.982109,0,
+online,no_recent_history,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,no_recent_history,,,override_rate,20,0.499375,0.49812500000000004,0.5,0,
+online,no_recent_history,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,no_recent_history,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,no_recent_history,,,abstention_rate,20,0.000625,0.0,0.0018750000000000004,0,
+online,no_recent_history,,,retrieval_precision,20,0.6112402343750001,0.6109375000000001,0.6118457031250001,0,
+online,no_recent_history,,,failure_recall,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,success_recall,20,1.0,1.0,1.0,1,
+online,no_recent_history,,,evidence_count,20,16.0,16.0,16.0,1,
+online,no_recent_history,,,evidence_weight,20,5.968358736804583,5.928861509414,6.006747215685938,0,
+online,no_recent_history,,,filled_weight,20,0.29614624782561455,0.2940842407096143,0.298178342296688,0,
+online,no_recent_history,,,rerank_p50_ms,20,7.249991595745087,7.15658985049231,7.349176451971289,0,
+online,no_recent_history,,,rerank_p95_ms,20,8.867333921371028,8.756443355872761,9.013617990800412,0,
+online,no_recent_history,,,write_p50_ms,20,6.676304212305695,6.530261483276263,6.8229359842371196,0,
+online,no_recent_history,,,write_p95_ms,20,7.603796952171251,7.374761852697702,7.842686786665581,0,
+online,no_recent_history,,,storage_bytes,20,8231122.45,8219890.827500001,8243322.5075,0,
+online,no_recent_history,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,success_rate,20,0.5293749999999999,0.52,0.5387500000000001,0,
+online,shuffled_memory,,,success_matte,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,success_glossy,20,0.05874999999999999,0.04000000000000001,0.0775,0,
+online,shuffled_memory,,,success_block_1,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,success_block_2,20,0.052500000000000005,0.025,0.08499999999999999,0,
+online,shuffled_memory,,,success_block_3,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,success_block_4,20,0.06499999999999999,0.0425,0.08750000000000001,0,
+online,shuffled_memory,,,repeated_slips,20,34.3,32.85,35.6,0,
+online,shuffled_memory,,,repeated_slips_block_4,20,16.95,16.15,17.7,0,
+online,shuffled_memory,,,glossy_failures,20,37.65,36.9,38.4,0,
+online,shuffled_memory,,,attempts_to_recovery,20,11.4,9.175,13.675,0,
+online,shuffled_memory,,,recovery_censored_blocks,20,0.75,0.45,1.05,0,
+online,shuffled_memory,,,return_mean,20,0.49195076637129265,0.4828122436204221,0.5015743047291846,0,
+online,shuffled_memory,,,return_matte,20,0.9916303750000001,0.9915616249999999,0.991701128125,0,
+online,shuffled_memory,,,return_glossy,20,-0.007728842257414739,-0.0259824220763128,0.011516155406453062,0,
+online,shuffled_memory,,,steps_matte,20,83.69624999999999,82.98871875,84.38375,0,
+online,shuffled_memory,,,override_rate,20,0.31999999999999995,0.29375,0.34812499999999996,0,
+online,shuffled_memory,,,correct_override_rate,20,0.089118255722167,0.06265748816794214,0.11613972614505783,0,
+online,shuffled_memory,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,shuffled_memory,,,false_veto_rate,20,0.34625000000000006,0.30374999999999996,0.39125,0,
+online,shuffled_memory,,,abstention_rate,20,0.190625,0.1675,0.21375000000000002,0,
+online,shuffled_memory,,,retrieval_precision,20,0.6880078124999999,0.6808203125,0.696123291015625,0,
+online,shuffled_memory,,,failure_recall,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,success_recall,20,1.0,1.0,1.0,1,
+online,shuffled_memory,,,evidence_count,20,16.0,16.0,16.0,1,
+online,shuffled_memory,,,evidence_weight,20,4.935567518458461,4.8399978497453935,5.044308126028553,0,
+online,shuffled_memory,,,filled_weight,20,0.28860988538493293,0.27900012578461225,0.2992189669349286,0,
+online,shuffled_memory,,,rerank_p50_ms,20,13.967131299432367,13.849397203885019,14.102646408136934,0,
+online,shuffled_memory,,,rerank_p95_ms,20,18.566766378935426,18.435126867814688,18.71936232788721,0,
+online,shuffled_memory,,,write_p50_ms,20,6.729643722064793,6.612629821756855,6.854860629828181,0,
+online,shuffled_memory,,,write_p95_ms,20,7.874319126131013,7.637445537635358,8.112720644567162,0,
+online,shuffled_memory,,,storage_bytes,20,8277046.3,8245770.234999999,8311547.89625,0,
+online,shuffled_memory,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,no_calibration,,,success_rate,20,0.5,0.5,0.5,1,
+online,no_calibration,,,success_matte,20,1.0,1.0,1.0,1,
+online,no_calibration,,,success_glossy,20,0.0,0.0,0.0,1,
+online,no_calibration,,,success_block_1,20,1.0,1.0,1.0,1,
+online,no_calibration,,,success_block_2,20,0.0,0.0,0.0,1,
+online,no_calibration,,,success_block_3,20,1.0,1.0,1.0,1,
+online,no_calibration,,,success_block_4,20,0.0,0.0,0.0,1,
+online,no_calibration,,,repeated_slips,20,36.9,36.05,37.65,0,
+online,no_calibration,,,repeated_slips_block_4,20,18.9,18.55,19.25,0,
+online,no_calibration,,,glossy_failures,20,40.0,40.0,40.0,1,
+online,no_calibration,,,attempts_to_recovery,20,20.0,20.0,20.0,1,
+online,no_calibration,,,recovery_censored_blocks,20,2.0,2.0,2.0,1,
+online,no_calibration,,,return_mean,20,0.46384898023616594,0.4628735795920763,0.464704916768993,0,
+online,no_calibration,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,no_calibration,,,return_glossy,20,-0.06419591452766829,-0.0661413261685491,-0.062495490062435204,0,
+online,no_calibration,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,no_calibration,,,override_rate,20,0.0,0.0,0.0,1,
+online,no_calibration,,,correct_override_rate,0,,,,0,
+online,no_calibration,,,harmful_override_rate,0,,,,0,
+online,no_calibration,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,no_calibration,,,abstention_rate,20,0.1875,0.18,0.195,0,
+online,no_calibration,,,retrieval_precision,20,0.8811188811188811,0.8811188811188811,0.8811188811188811,1,
+online,no_calibration,,,failure_recall,20,1.0,1.0,1.0,1,
+online,no_calibration,,,success_recall,20,1.0,1.0,1.0,1,
+online,no_calibration,,,evidence_count,20,3.575,3.575,3.575,1,
+online,no_calibration,,,evidence_weight,20,1.471628320018803,1.464849255526991,1.4784243354299977,0,
+online,no_calibration,,,filled_weight,20,0.1820919924902587,0.18014353809552236,0.18412929635045497,0,
+online,no_calibration,,,rerank_p50_ms,20,1.7920240643434227,1.7621573252836242,1.8233088942361064,0,
+online,no_calibration,,,rerank_p95_ms,20,2.8290673124138266,2.795020852878224,2.865307278436376,0,
+online,no_calibration,,,write_p50_ms,20,4.455348988994956,4.355400582426228,4.560296791023575,0,
+online,no_calibration,,,write_p95_ms,20,5.367770816665143,5.089912375347922,5.73560415848624,0,
+online,no_calibration,,,storage_bytes,20,2648846.95,2645119.77,2652561.26625,0,
+online,no_calibration,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,success_rate,20,0.99,0.9862500000000001,0.99375,0,
+online,critic_return_only,,,success_matte,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,
+online,critic_return_only,,,success_block_1,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,
+online,critic_return_only,,,success_block_3,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,success_block_4,20,0.9925,0.985,1.0,0,
+online,critic_return_only,,,repeated_slips,20,0.75,0.5,1.0,0,
+online,critic_return_only,,,repeated_slips_block_4,20,0.1,0.0,0.25,0,
+online,critic_return_only,,,glossy_failures,20,0.8,0.5,1.1,0,
+online,critic_return_only,,,attempts_to_recovery,20,0.1,0.025,0.2,0,
+online,critic_return_only,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,critic_return_only,,,return_mean,20,0.9765087946528309,0.9725583189878059,0.9804217543624799,0,
+online,critic_return_only,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,critic_return_only,,,return_glossy,20,0.9611237143056615,0.9532358263846764,0.9689348497617025,0,
+online,critic_return_only,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,critic_return_only,,,override_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,
+online,critic_return_only,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,critic_return_only,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,critic_return_only,,,abstention_rate,20,0.010000000000000002,0.00625,0.014375000000000002,0,
+online,critic_return_only,,,retrieval_precision,20,0.6148242187499999,0.6133886718750001,0.6162988281249999,0,
+online,critic_return_only,,,failure_recall,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,success_recall,20,1.0,1.0,1.0,1,
+online,critic_return_only,,,evidence_count,20,16.0,16.0,16.0,1,
+online,critic_return_only,,,evidence_weight,20,4.9322321075415285,4.879788114393494,4.987156827579182,0,
+online,critic_return_only,,,filled_weight,20,0.27442890955045446,0.2714400407637726,0.2776234204371206,0,
+online,critic_return_only,,,rerank_p50_ms,20,7.194135489407927,7.121658756805118,7.271552125457674,0,
+online,critic_return_only,,,rerank_p95_ms,20,8.867080168565735,8.796730240806937,8.944494748662692,0,
+online,critic_return_only,,,write_p50_ms,20,6.69658025726676,6.549874976626597,6.843930157483555,0,
+online,critic_return_only,,,write_p95_ms,20,7.668803493725136,7.428934352705255,7.933427880663658,0,
+online,critic_return_only,,,storage_bytes,20,8246571.9,8234518.0875,8260376.57,0,
+online,critic_return_only,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,success_rate,20,0.99,0.9862500000000001,0.99375,0,
+online,critic_risk_only,,,success_matte,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,
+online,critic_risk_only,,,success_block_1,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,
+online,critic_risk_only,,,success_block_3,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,success_block_4,20,0.9925,0.985,1.0,0,
+online,critic_risk_only,,,repeated_slips,20,0.75,0.5,1.0,0,
+online,critic_risk_only,,,repeated_slips_block_4,20,0.1,0.0,0.25,0,
+online,critic_risk_only,,,glossy_failures,20,0.8,0.5,1.1,0,
+online,critic_risk_only,,,attempts_to_recovery,20,0.1,0.025,0.2,0,
+online,critic_risk_only,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+online,critic_risk_only,,,return_mean,20,0.9765087946528309,0.9725583189878059,0.9804217543624799,0,
+online,critic_risk_only,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+online,critic_risk_only,,,return_glossy,20,0.9611237143056615,0.9532358263846764,0.9689348497617025,0,
+online,critic_risk_only,,,steps_matte,20,81.06125,80.545,81.57875,0,
+online,critic_risk_only,,,override_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,
+online,critic_risk_only,,,correct_override_rate,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+online,critic_risk_only,,,false_veto_rate,20,0.0,0.0,0.0,1,
+online,critic_risk_only,,,abstention_rate,20,0.010000000000000002,0.00625,0.014375000000000002,0,
+online,critic_risk_only,,,retrieval_precision,20,0.6148242187499999,0.6133886718750001,0.6162988281249999,0,
+online,critic_risk_only,,,failure_recall,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,success_recall,20,1.0,1.0,1.0,1,
+online,critic_risk_only,,,evidence_count,20,16.0,16.0,16.0,1,
+online,critic_risk_only,,,evidence_weight,20,4.9322321075415285,4.879788114393494,4.987156827579182,0,
+online,critic_risk_only,,,filled_weight,20,0.27442890955045446,0.2714400407637726,0.2776234204371206,0,
+online,critic_risk_only,,,rerank_p50_ms,20,7.199137506540865,7.128009751322679,7.282723281241488,0,
+online,critic_risk_only,,,rerank_p95_ms,20,8.850390726001933,8.75794832885731,8.976932417484932,0,
+online,critic_risk_only,,,write_p50_ms,20,6.705020775552839,6.558659941656515,6.854895815777127,0,
+online,critic_risk_only,,,write_p95_ms,20,7.667568578617647,7.434742387733422,7.926334724499611,0,
+online,critic_risk_only,,,storage_bytes,20,8233669.5,8221634.73125,8247723.54375,0,
+online,critic_risk_only,,,audit_completeness,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_rate,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_matte,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_glossy,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_block_1,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_block_2,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_block_3,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_block_4,20,1.0,1.0,1.0,1,
+frozen,vector,,,repeated_slips,20,0.0,0.0,0.0,1,
+frozen,vector,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+frozen,vector,,,glossy_failures,20,0.0,0.0,0.0,1,
+frozen,vector,,,attempts_to_recovery,20,0.0,0.0,0.0,1,
+frozen,vector,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+frozen,vector,,,return_mean,20,0.9869781875000001,0.9869340625000002,0.9870216265624999,0,
+frozen,vector,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+frozen,vector,,,return_glossy,20,0.9820624999999998,0.9820073718749996,0.982118,0,
+frozen,vector,,,steps_matte,20,81.06125,80.545,81.57875,0,
+frozen,vector,,,override_rate,20,0.5,0.5,0.5,1,
+frozen,vector,,,correct_override_rate,20,1.0,1.0,1.0,1,
+frozen,vector,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+frozen,vector,,,false_veto_rate,20,0.0,0.0,0.0,1,
+frozen,vector,,,abstention_rate,20,0.0,0.0,0.0,1,
+frozen,vector,,,retrieval_precision,20,1.0,1.0,1.0,1,
+frozen,vector,,,failure_recall,20,1.0,1.0,1.0,1,
+frozen,vector,,,success_recall,20,1.0,1.0,1.0,1,
+frozen,vector,,,evidence_count,20,16.0,16.0,16.0,1,
+frozen,vector,,,evidence_weight,20,7.999764898625926,7.999376896873648,7.999983817788347,0,
+frozen,vector,,,filled_weight,20,0.0,0.0,0.0,1,
+frozen,vector,,,rerank_p50_ms,20,2.8659677132964134,2.8435976308537647,2.8887087968178093,0,
+frozen,vector,,,rerank_p95_ms,20,3.087056858930737,2.9990621866309084,3.201566453644773,0,
+frozen,vector,,,write_p50_ms,20,4.353999043814838,4.2345271274098195,4.47402330202749,0,
+frozen,vector,,,write_p95_ms,20,5.252854209393263,5.099413214978995,5.424367103056284,0,
+frozen,vector,,,storage_bytes,20,3402585.65,3398294.56375,3407158.415,0,
+frozen,vector,,,audit_completeness,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_rate,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_matte,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_glossy,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_block_1,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_block_2,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_block_3,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_block_4,20,1.0,1.0,1.0,1,
+frozen,flat,,,repeated_slips,20,0.0,0.0,0.0,1,
+frozen,flat,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+frozen,flat,,,glossy_failures,20,0.0,0.0,0.0,1,
+frozen,flat,,,attempts_to_recovery,20,0.0,0.0,0.0,1,
+frozen,flat,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+frozen,flat,,,return_mean,20,0.9869781875000001,0.9869340625000002,0.9870216265624999,0,
+frozen,flat,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+frozen,flat,,,return_glossy,20,0.9820624999999998,0.9820073718749996,0.982118,0,
+frozen,flat,,,steps_matte,20,81.06125,80.545,81.57875,0,
+frozen,flat,,,override_rate,20,0.5,0.5,0.5,1,
+frozen,flat,,,correct_override_rate,20,1.0,1.0,1.0,1,
+frozen,flat,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+frozen,flat,,,false_veto_rate,20,0.0,0.0,0.0,1,
+frozen,flat,,,abstention_rate,20,0.0,0.0,0.0,1,
+frozen,flat,,,retrieval_precision,20,1.0,1.0,1.0,1,
+frozen,flat,,,failure_recall,20,1.0,1.0,1.0,1,
+frozen,flat,,,success_recall,20,1.0,1.0,1.0,1,
+frozen,flat,,,evidence_count,20,16.0,16.0,16.0,1,
+frozen,flat,,,evidence_weight,20,7.534030859462402,7.518686107245346,7.548179484725292,0,
+frozen,flat,,,filled_weight,20,1.2395110308997064,1.2341259690993085,1.2448147423333573,0,
+frozen,flat,,,rerank_p50_ms,20,3.4632364520803094,3.431986049399711,3.4954584698425606,0,
+frozen,flat,,,rerank_p95_ms,20,3.85517975082621,3.810172975267051,3.90006925718626,0,
+frozen,flat,,,write_p50_ms,20,4.322645766660571,4.20246417139424,4.44293256761739,0,
+frozen,flat,,,write_p95_ms,20,5.197670394554734,5.007808616646798,5.413974073890131,0,
+frozen,flat,,,storage_bytes,20,3422656.05,3418335.0625,3427153.34875,0,
+frozen,flat,,,audit_completeness,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_rate,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_matte,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_glossy,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_block_1,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_block_2,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_block_3,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_block_4,20,1.0,1.0,1.0,1,
+frozen,graph,,,repeated_slips,20,0.0,0.0,0.0,1,
+frozen,graph,,,repeated_slips_block_4,20,0.0,0.0,0.0,1,
+frozen,graph,,,glossy_failures,20,0.0,0.0,0.0,1,
+frozen,graph,,,attempts_to_recovery,20,0.0,0.0,0.0,1,
+frozen,graph,,,recovery_censored_blocks,20,0.0,0.0,0.0,1,
+frozen,graph,,,return_mean,20,0.9869781875000001,0.9869340625000002,0.9870216265624999,0,
+frozen,graph,,,return_matte,20,0.9918938749999999,0.991842125,0.9919455000000001,0,
+frozen,graph,,,return_glossy,20,0.9820624999999998,0.9820073718749996,0.982118,0,
+frozen,graph,,,steps_matte,20,81.06125,80.545,81.57875,0,
+frozen,graph,,,override_rate,20,0.5,0.5,0.5,1,
+frozen,graph,,,correct_override_rate,20,1.0,1.0,1.0,1,
+frozen,graph,,,harmful_override_rate,20,0.0,0.0,0.0,1,
+frozen,graph,,,false_veto_rate,20,0.0,0.0,0.0,1,
+frozen,graph,,,abstention_rate,20,0.0,0.0,0.0,1,
+frozen,graph,,,retrieval_precision,20,1.0,1.0,1.0,1,
+frozen,graph,,,failure_recall,20,1.0,1.0,1.0,1,
+frozen,graph,,,success_recall,20,1.0,1.0,1.0,1,
+frozen,graph,,,evidence_count,20,16.0,16.0,16.0,1,
+frozen,graph,,,evidence_weight,20,7.523161237408109,7.507672614909889,7.537407603041015,0,
+frozen,graph,,,filled_weight,20,1.224416334938218,1.2189967264419073,1.2297349765206718,0,
+frozen,graph,,,rerank_p50_ms,20,19.490873022004962,19.438786686514504,19.542778227187227,0,
+frozen,graph,,,rerank_p95_ms,20,21.35898592881858,20.667520597460673,22.147406757081626,0,
+frozen,graph,,,write_p50_ms,20,7.891702151391655,7.75583800743334,8.033072537800763,0,
+frozen,graph,,,write_p95_ms,20,9.26522756461054,9.061295143881578,9.48516448639566,0,
+frozen,graph,,,storage_bytes,20,7437555.25,7432093.194999999,7443267.217499999,0,
+frozen,graph,,,audit_completeness,20,1.0,1.0,1.0,1,
+online,finish_rule,online,base,success_rate,20,0.5,0.5,0.5,1,"higher by 0.500, interval [0.500, 0.500]"
+online,finish_rule,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,finish_rule,online,base,success_glossy,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+online,finish_rule,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,finish_rule,online,base,success_block_2,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+online,finish_rule,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,finish_rule,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+online,finish_rule,online,base,repeated_slips,20,-37.9,-38.65,-37.05,0,"lower by 37.900, interval [-38.650, -37.050]"
+online,finish_rule,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+online,finish_rule,online,base,glossy_failures,20,-40.0,-40.0,-40.0,1,"lower by 40.000, interval [-40.000, -40.000]"
+online,finish_rule,online,base,attempts_to_recovery,20,-20.0,-20.0,-20.0,1,"lower by 20.000, interval [-20.000, -20.000]"
+online,finish_rule,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,finish_rule,online,base,return_mean,20,0.5231292072638343,0.5222787995072657,0.5240943657575361,0,"higher by 0.523, interval [0.522, 0.524]"
+online,finish_rule,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,finish_rule,online,base,return_glossy,20,1.0462584145276683,1.0445575990145315,1.0481887315150722,0,"higher by 1.046, interval [1.045, 1.048]"
+online,finish_rule,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,finish_rule,online,base,override_rate,0,,,,0,not defined in any seed
+online,finish_rule,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,finish_rule,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,finish_rule,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,finish_rule,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,finish_rule,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,finish_rule,online,base,failure_recall,0,,,,0,not defined in any seed
+online,finish_rule,online,base,success_recall,0,,,,0,not defined in any seed
+online,finish_rule,online,base,evidence_count,0,,,,0,not defined in any seed
+online,finish_rule,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,finish_rule,online,base,filled_weight,0,,,,0,not defined in any seed
+online,finish_rule,online,base,rerank_p50_ms,20,0.004081195220351219,0.0019813005928881466,0.006343762797769159,0,"higher by 0.0041, interval [0.0020, 0.0063]"
+online,finish_rule,online,base,rerank_p95_ms,20,-0.004782946780323968,-0.015533715224591987,0.006509649188956248,0,no difference detected
+online,finish_rule,online,base,write_p50_ms,20,0.4526269738562405,0.3818634766503237,0.5207262185285799,0,"higher by 0.453, interval [0.382, 0.521]"
+online,finish_rule,online,base,write_p95_ms,20,0.5290496966335922,0.26628780376631733,0.7227307828143237,0,"higher by 0.529, interval [0.266, 0.723]"
+online,finish_rule,online,base,storage_bytes,20,504906.7,503034.44875000004,506781.7825,0,"higher by 504,907, interval [503,034, 506,782]"
+online,finish_rule,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,success_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,"higher by 0.490, interval [0.486, 0.494]"
+online,vector,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,"higher by 0.980, interval [0.973, 0.988]"
+online,vector,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,"higher by 0.967, interval [0.955, 0.980]"
+online,vector,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,success_block_4,20,0.9925,0.985,1.0,0,"higher by 0.993, interval [0.985, 1.000]"
+online,vector,online,base,repeated_slips,20,-37.15,-37.95,-36.25,0,"lower by 37.150, interval [-37.950, -36.250]"
+online,vector,online,base,repeated_slips_block_4,20,-18.8,-19.2,-18.35,0,"lower by 18.800, interval [-19.200, -18.350]"
+online,vector,online,base,glossy_failures,20,-39.2,-39.5,-38.9,0,"lower by 39.200, interval [-39.500, -38.900]"
+online,vector,online,base,attempts_to_recovery,20,-19.9,-19.975,-19.8,0,"lower by 19.900, interval [-19.975, -19.800]"
+online,vector,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,vector,online,base,return_mean,20,0.5126598144166647,0.5090572216739944,0.516280254661825,0,"higher by 0.513, interval [0.509, 0.516]"
+online,vector,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,return_glossy,20,1.0253196288333295,1.018114443347989,1.03256050932365,0,"higher by 1.025, interval [1.018, 1.033]"
+online,vector,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,base,override_rate,0,,,,0,not defined in any seed
+online,vector,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,vector,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,vector,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,vector,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,vector,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,vector,online,base,failure_recall,0,,,,0,not defined in any seed
+online,vector,online,base,success_recall,0,,,,0,not defined in any seed
+online,vector,online,base,evidence_count,0,,,,0,not defined in any seed
+online,vector,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,vector,online,base,filled_weight,0,,,,0,not defined in any seed
+online,vector,online,base,rerank_p50_ms,20,1.7293228767812252,1.7136737841065042,1.745004165568389,0,"higher by 1.729, interval [1.714, 1.745]"
+online,vector,online,base,rerank_p95_ms,20,1.8292748159728944,1.802962569956435,1.8597782343858853,0,"higher by 1.829, interval [1.803, 1.860]"
+online,vector,online,base,write_p50_ms,20,0.8956686942838132,0.8398408521316014,0.9483551728772,0,"higher by 0.896, interval [0.840, 0.948]"
+online,vector,online,base,write_p95_ms,20,0.9047156001906842,0.6635301982169038,1.0975702766154427,0,"higher by 0.905, interval [0.664, 1.098]"
+online,vector,online,base,storage_bytes,20,2471256.9,2466959.6112499996,2475366.00625,0,"higher by 2,471,257, interval [2,466,960, 2,475,366]"
+online,vector,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,success_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,"higher by 0.490, interval [0.486, 0.494]"
+online,flat,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,"higher by 0.980, interval [0.973, 0.988]"
+online,flat,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,"higher by 0.967, interval [0.955, 0.980]"
+online,flat,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,success_block_4,20,0.9925,0.985,1.0,0,"higher by 0.993, interval [0.985, 1.000]"
+online,flat,online,base,repeated_slips,20,-37.15,-37.95,-36.25,0,"lower by 37.150, interval [-37.950, -36.250]"
+online,flat,online,base,repeated_slips_block_4,20,-18.8,-19.2,-18.35,0,"lower by 18.800, interval [-19.200, -18.350]"
+online,flat,online,base,glossy_failures,20,-39.2,-39.5,-38.9,0,"lower by 39.200, interval [-39.500, -38.900]"
+online,flat,online,base,attempts_to_recovery,20,-19.9,-19.975,-19.8,0,"lower by 19.900, interval [-19.975, -19.800]"
+online,flat,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,flat,online,base,return_mean,20,0.5126598144166647,0.5090572216739944,0.516280254661825,0,"higher by 0.513, interval [0.509, 0.516]"
+online,flat,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,return_glossy,20,1.0253196288333295,1.018114443347989,1.03256050932365,0,"higher by 1.025, interval [1.018, 1.033]"
+online,flat,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,base,override_rate,0,,,,0,not defined in any seed
+online,flat,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,flat,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,flat,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,flat,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,flat,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,flat,online,base,failure_recall,0,,,,0,not defined in any seed
+online,flat,online,base,success_recall,0,,,,0,not defined in any seed
+online,flat,online,base,evidence_count,0,,,,0,not defined in any seed
+online,flat,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,flat,online,base,filled_weight,0,,,,0,not defined in any seed
+online,flat,online,base,rerank_p50_ms,20,1.8723749555647373,1.8528215732658282,1.8922432302497327,0,"higher by 1.872, interval [1.853, 1.892]"
+online,flat,online,base,rerank_p95_ms,20,2.075305551989004,2.0400734622671735,2.1100844106986187,0,"higher by 2.075, interval [2.040, 2.110]"
+online,flat,online,base,write_p50_ms,20,0.7351874490268528,0.6587130037951283,0.8095018367748708,0,"higher by 0.735, interval [0.659, 0.810]"
+online,flat,online,base,write_p95_ms,20,0.8422749047167599,0.5538881881220734,1.084121886146022,0,"higher by 0.842, interval [0.554, 1.084]"
+online,flat,online,base,storage_bytes,20,1848869.7,1844411.43875,1852994.8787500001,0,"higher by 1,848,870, interval [1,844,411, 1,852,995]"
+online,flat,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,success_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,"higher by 0.490, interval [0.486, 0.494]"
+online,graph,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,"higher by 0.980, interval [0.973, 0.988]"
+online,graph,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,"higher by 0.967, interval [0.955, 0.980]"
+online,graph,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,success_block_4,20,0.9925,0.985,1.0,0,"higher by 0.993, interval [0.985, 1.000]"
+online,graph,online,base,repeated_slips,20,-37.15,-37.95,-36.25,0,"lower by 37.150, interval [-37.950, -36.250]"
+online,graph,online,base,repeated_slips_block_4,20,-18.8,-19.2,-18.35,0,"lower by 18.800, interval [-19.200, -18.350]"
+online,graph,online,base,glossy_failures,20,-39.2,-39.5,-38.9,0,"lower by 39.200, interval [-39.500, -38.900]"
+online,graph,online,base,attempts_to_recovery,20,-19.9,-19.975,-19.8,0,"lower by 19.900, interval [-19.975, -19.800]"
+online,graph,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,graph,online,base,return_mean,20,0.5126598144166647,0.5090572216739944,0.516280254661825,0,"higher by 0.513, interval [0.509, 0.516]"
+online,graph,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,return_glossy,20,1.0253196288333295,1.018114443347989,1.03256050932365,0,"higher by 1.025, interval [1.018, 1.033]"
+online,graph,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,base,override_rate,0,,,,0,not defined in any seed
+online,graph,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,graph,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,graph,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,graph,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,graph,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,graph,online,base,failure_recall,0,,,,0,not defined in any seed
+online,graph,online,base,success_recall,0,,,,0,not defined in any seed
+online,graph,online,base,evidence_count,0,,,,0,not defined in any seed
+online,graph,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,graph,online,base,filled_weight,0,,,,0,not defined in any seed
+online,graph,online,base,rerank_p50_ms,20,6.923660519532859,6.850511048396584,7.004916190926451,0,"higher by 6.924, interval [6.851, 7.005]"
+online,graph,online,base,rerank_p95_ms,20,8.629786575911567,8.482622047915356,8.84639204290579,0,"higher by 8.630, interval [8.483, 8.846]"
+online,graph,online,base,write_p50_ms,20,2.844331250526011,2.7719009973225184,2.9177734995028004,0,"higher by 2.844, interval [2.772, 2.918]"
+online,graph,online,base,write_p95_ms,20,2.940527107566595,2.660461992782075,3.1444267483311705,0,"higher by 2.941, interval [2.660, 3.144]"
+online,graph,online,base,storage_bytes,20,5361189.7,5350274.11,5372636.58375,0,"higher by 5,361,190, interval [5,350,274, 5,372,637]"
+online,graph,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,base,success_rate,20,0.49874999999999997,0.49624999999999997,0.5,0,"higher by 0.499, interval [0.496, 0.500]"
+online,no_finish,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,base,success_glossy,20,0.9974999999999999,0.9924999999999999,1.0,0,"higher by 0.997, interval [0.992, 1.000]"
+online,no_finish,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,base,success_block_2,20,0.9949999999999999,0.985,1.0,0,"higher by 0.995, interval [0.985, 1.000]"
+online,no_finish,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+online,no_finish,online,base,repeated_slips,20,-37.8,-38.55,-36.95,0,"lower by 37.800, interval [-38.550, -36.950]"
+online,no_finish,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+online,no_finish,online,base,glossy_failures,20,-39.9,-40.0,-39.7,0,"lower by 39.900, interval [-40.000, -39.700]"
+online,no_finish,online,base,attempts_to_recovery,20,-20.0,-20.0,-20.0,1,"lower by 20.000, interval [-20.000, -20.000]"
+online,no_finish,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,no_finish,online,base,return_mean,20,0.5198218571459845,0.5168123925806012,0.5218704576308166,0,"higher by 0.520, interval [0.517, 0.522]"
+online,no_finish,online,base,return_matte,20,-0.004014374999999998,-0.00403575,-0.003987371874999978,0,"lower by 0.0040, interval [-0.0040, -0.0040]"
+online,no_finish,online,base,return_glossy,20,1.043658089291969,1.0376132188469696,1.0477666033678061,0,"higher by 1.044, interval [1.038, 1.048]"
+online,no_finish,online,base,steps_matte,20,40.14375,39.873718749999995,40.3575,0,"higher by 40.144, interval [39.874, 40.358]"
+online,no_finish,online,base,override_rate,0,,,,0,not defined in any seed
+online,no_finish,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,no_finish,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,no_finish,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,no_finish,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,no_finish,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,no_finish,online,base,failure_recall,0,,,,0,not defined in any seed
+online,no_finish,online,base,success_recall,0,,,,0,not defined in any seed
+online,no_finish,online,base,evidence_count,0,,,,0,not defined in any seed
+online,no_finish,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,no_finish,online,base,filled_weight,0,,,,0,not defined in any seed
+online,no_finish,online,base,rerank_p50_ms,20,6.965943751856685,6.917641281324904,7.017618380486965,0,"higher by 6.966, interval [6.918, 7.018]"
+online,no_finish,online,base,rerank_p95_ms,20,8.807992722140625,8.756744046055246,8.85948593026842,0,"higher by 8.808, interval [8.757, 8.859]"
+online,no_finish,online,base,write_p50_ms,20,3.2813322846777737,3.2066235624370165,3.354950645007193,0,"higher by 3.281, interval [3.207, 3.355]"
+online,no_finish,online,base,write_p95_ms,20,3.3005460910499096,3.001040940085659,3.532902430742979,0,"higher by 3.301, interval [3.001, 3.533]"
+online,no_finish,online,base,storage_bytes,20,6011028.45,5989025.42875,6029679.64,0,"higher by 6,011,028, interval [5,989,025, 6,029,680]"
+online,no_finish,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,success_rate,20,0.499375,0.49812500000000004,0.5,0,"higher by 0.499, interval [0.498, 0.500]"
+online,no_recent_history,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,success_glossy,20,0.99875,0.9962500000000001,1.0,0,"higher by 0.999, interval [0.996, 1.000]"
+online,no_recent_history,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,success_block_2,20,0.9974999999999999,0.9924999999999999,1.0,0,"higher by 0.997, interval [0.992, 1.000]"
+online,no_recent_history,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+online,no_recent_history,online,base,repeated_slips,20,-37.85,-38.6,-37.0,0,"lower by 37.850, interval [-38.600, -37.000]"
+online,no_recent_history,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+online,no_recent_history,online,base,glossy_failures,20,-39.95,-40.0,-39.85,0,"lower by 39.950, interval [-40.000, -39.850]"
+online,no_recent_history,online,base,attempts_to_recovery,20,-19.975,-20.0,-19.925,0,"lower by 19.975, interval [-20.000, -19.925]"
+online,no_recent_history,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,no_recent_history,online,base,return_mean,20,0.5224800822638342,0.5208048402454899,0.5238883602519108,0,"higher by 0.522, interval [0.521, 0.524]"
+online,no_recent_history,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,return_glossy,20,1.0449601645276683,1.0416096804909794,1.0477767205038215,0,"higher by 1.045, interval [1.042, 1.048]"
+online,no_recent_history,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,base,override_rate,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,failure_recall,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,success_recall,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,evidence_count,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,filled_weight,0,,,,0,not defined in any seed
+online,no_recent_history,online,base,rerank_p50_ms,20,6.995338457636535,6.907789587858133,7.088640003930777,0,"higher by 6.995, interval [6.908, 7.089]"
+online,no_recent_history,online,base,rerank_p95_ms,20,8.569868862396106,8.47001825022744,8.70240307849599,0,"higher by 8.570, interval [8.470, 8.702]"
+online,no_recent_history,online,base,write_p50_ms,20,2.8849458787590265,2.814810231793672,2.9584557173075154,0,"higher by 2.885, interval [2.815, 2.958]"
+online,no_recent_history,online,base,write_p95_ms,20,2.929130169795826,2.671232142718509,3.1253279476659372,0,"higher by 2.929, interval [2.671, 3.125]"
+online,no_recent_history,online,base,storage_bytes,20,5347583.45,5337600.586250001,5357464.1225,0,"higher by 5,347,583, interval [5,337,601, 5,357,464]"
+online,no_recent_history,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,base,success_rate,20,0.029374999999999984,0.01999999999999999,0.03874999999999999,0,"higher by 0.029, interval [0.020, 0.039]"
+online,shuffled_memory,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,base,success_glossy,20,0.05874999999999999,0.04000000000000001,0.0775,0,"higher by 0.059, interval [0.040, 0.077]"
+online,shuffled_memory,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,base,success_block_2,20,0.052500000000000005,0.025,0.08499999999999999,0,"higher by 0.053, interval [0.025, 0.085]"
+online,shuffled_memory,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,base,success_block_4,20,0.06499999999999999,0.0425,0.08750000000000001,0,"higher by 0.065, interval [0.043, 0.088]"
+online,shuffled_memory,online,base,repeated_slips,20,-3.6,-4.6,-2.55,0,"lower by 3.600, interval [-4.600, -2.550]"
+online,shuffled_memory,online,base,repeated_slips_block_4,20,-1.95,-2.65,-1.25,0,"lower by 1.950, interval [-2.650, -1.250]"
+online,shuffled_memory,online,base,glossy_failures,20,-2.35,-3.1,-1.6,0,"lower by 2.350, interval [-3.100, -1.600]"
+online,shuffled_memory,online,base,attempts_to_recovery,20,-8.6,-10.825,-6.325,0,"lower by 8.600, interval [-10.825, -6.325]"
+online,shuffled_memory,online,base,recovery_censored_blocks,20,-1.25,-1.55,-0.95,0,"lower by 1.250, interval [-1.550, -0.950]"
+online,shuffled_memory,online,base,return_mean,20,0.02810178613512677,0.018826300219891182,0.03789112010033061,0,"higher by 0.028, interval [0.019, 0.038]"
+online,shuffled_memory,online,base,return_matte,20,-0.00026350000000001096,-0.000333378125000018,-0.00019575000000000565,0,"lower by 0.00026, interval [-0.00033, -0.00020]"
+online,shuffled_memory,online,base,return_glossy,20,0.056467072270253535,0.037888688549147814,0.07608192324333488,0,"higher by 0.056, interval [0.038, 0.076]"
+online,shuffled_memory,online,base,steps_matte,20,2.6349999999999993,1.9574999999999974,3.333781250000001,0,"higher by 2.635, interval [1.957, 3.334]"
+online,shuffled_memory,online,base,override_rate,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,failure_recall,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,success_recall,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,evidence_count,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,filled_weight,0,,,,0,not defined in any seed
+online,shuffled_memory,online,base,rerank_p50_ms,20,13.712478161323816,13.597092367708683,13.846287978522014,0,"higher by 13.712, interval [13.597, 13.846]"
+online,shuffled_memory,online,base,rerank_p95_ms,20,18.269301319960505,18.145927305857185,18.411288183153374,0,"higher by 18.269, interval [18.146, 18.411]"
+online,shuffled_memory,online,base,write_p50_ms,20,2.938285388518125,2.855373489437625,3.0285436008125544,0,"higher by 2.938, interval [2.855, 3.029]"
+online,shuffled_memory,online,base,write_p95_ms,20,3.199652343755588,2.860093799070455,3.492964459263021,0,"higher by 3.200, interval [2.860, 3.493]"
+online,shuffled_memory,online,base,storage_bytes,20,5393507.3,5360264.5925,5429931.21375,0,"higher by 5,393,507, interval [5,360,265, 5,429,931]"
+online,shuffled_memory,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,repeated_slips,20,-1.0,-1.0,-1.0,1,"lower by 1.000, interval [-1.000, -1.000]"
+online,no_calibration,online,base,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,base,override_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,no_calibration,online,base,failure_recall,0,,,,0,not defined in any seed
+online,no_calibration,online,base,success_recall,0,,,,0,not defined in any seed
+online,no_calibration,online,base,evidence_count,0,,,,0,not defined in any seed
+online,no_calibration,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,no_calibration,online,base,filled_weight,0,,,,0,not defined in any seed
+online,no_calibration,online,base,rerank_p50_ms,20,1.5373709262348711,1.5114049141993746,1.5638226334704086,0,"higher by 1.537, interval [1.511, 1.564]"
+online,no_calibration,online,base,rerank_p95_ms,20,2.531602253438905,2.50350843949127,2.560966403601924,0,"higher by 2.532, interval [2.504, 2.561]"
+online,no_calibration,online,base,write_p50_ms,20,0.6639906554482877,0.595328611379955,0.7257856876822187,0,"higher by 0.664, interval [0.595, 0.726]"
+online,no_calibration,online,base,write_p95_ms,20,0.6931040342897173,0.30262452384340555,1.0941710620536458,0,"higher by 0.693, interval [0.303, 1.094]"
+online,no_calibration,online,base,storage_bytes,20,-234692.05,-238188.04625,-231281.93625,0,"lower by 234,692, interval [-238,188, -231,282]"
+online,no_calibration,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,success_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,"higher by 0.490, interval [0.486, 0.494]"
+online,critic_return_only,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,"higher by 0.980, interval [0.973, 0.988]"
+online,critic_return_only,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,"higher by 0.967, interval [0.955, 0.980]"
+online,critic_return_only,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,success_block_4,20,0.9925,0.985,1.0,0,"higher by 0.993, interval [0.985, 1.000]"
+online,critic_return_only,online,base,repeated_slips,20,-37.15,-37.95,-36.25,0,"lower by 37.150, interval [-37.950, -36.250]"
+online,critic_return_only,online,base,repeated_slips_block_4,20,-18.8,-19.2,-18.35,0,"lower by 18.800, interval [-19.200, -18.350]"
+online,critic_return_only,online,base,glossy_failures,20,-39.2,-39.5,-38.9,0,"lower by 39.200, interval [-39.500, -38.900]"
+online,critic_return_only,online,base,attempts_to_recovery,20,-19.9,-19.975,-19.8,0,"lower by 19.900, interval [-19.975, -19.800]"
+online,critic_return_only,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,critic_return_only,online,base,return_mean,20,0.5126598144166647,0.5090572216739944,0.516280254661825,0,"higher by 0.513, interval [0.509, 0.516]"
+online,critic_return_only,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,return_glossy,20,1.0253196288333295,1.018114443347989,1.03256050932365,0,"higher by 1.025, interval [1.018, 1.033]"
+online,critic_return_only,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,base,override_rate,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,failure_recall,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,success_recall,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,evidence_count,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,filled_weight,0,,,,0,not defined in any seed
+online,critic_return_only,online,base,rerank_p50_ms,20,6.939482351299375,6.871462636627257,7.012187573418487,0,"higher by 6.939, interval [6.871, 7.012]"
+online,critic_return_only,online,base,rerank_p95_ms,20,8.569615109590814,8.508466165978462,8.637213965062983,0,"higher by 8.570, interval [8.508, 8.637]"
+online,critic_return_only,online,base,write_p50_ms,20,2.9052219237200916,2.809899278508965,3.0084294072003104,0,"higher by 2.905, interval [2.810, 3.008]"
+online,critic_return_only,online,base,write_p95_ms,20,2.994136711349711,2.6753162147651888,3.298546733218245,0,"higher by 2.994, interval [2.675, 3.299]"
+online,critic_return_only,online,base,storage_bytes,20,5363032.9,5352480.11625,5373907.212499999,0,"higher by 5,363,033, interval [5,352,480, 5,373,907]"
+online,critic_return_only,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,success_rate,20,0.4900000000000001,0.48625000000000007,0.49375,0,"higher by 0.490, interval [0.486, 0.494]"
+online,critic_risk_only,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,success_glossy,20,0.9800000000000002,0.9725000000000001,0.9875,0,"higher by 0.980, interval [0.973, 0.988]"
+online,critic_risk_only,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,success_block_2,20,0.9674999999999999,0.9549999999999998,0.9799999999999999,0,"higher by 0.967, interval [0.955, 0.980]"
+online,critic_risk_only,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,success_block_4,20,0.9925,0.985,1.0,0,"higher by 0.993, interval [0.985, 1.000]"
+online,critic_risk_only,online,base,repeated_slips,20,-37.15,-37.95,-36.25,0,"lower by 37.150, interval [-37.950, -36.250]"
+online,critic_risk_only,online,base,repeated_slips_block_4,20,-18.8,-19.2,-18.35,0,"lower by 18.800, interval [-19.200, -18.350]"
+online,critic_risk_only,online,base,glossy_failures,20,-39.2,-39.5,-38.9,0,"lower by 39.200, interval [-39.500, -38.900]"
+online,critic_risk_only,online,base,attempts_to_recovery,20,-19.9,-19.975,-19.8,0,"lower by 19.900, interval [-19.975, -19.800]"
+online,critic_risk_only,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+online,critic_risk_only,online,base,return_mean,20,0.5126598144166647,0.5090572216739944,0.516280254661825,0,"higher by 0.513, interval [0.509, 0.516]"
+online,critic_risk_only,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,return_glossy,20,1.0253196288333295,1.018114443347989,1.03256050932365,0,"higher by 1.025, interval [1.018, 1.033]"
+online,critic_risk_only,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,base,override_rate,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,correct_override_rate,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,false_veto_rate,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,abstention_rate,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,retrieval_precision,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,failure_recall,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,success_recall,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,evidence_count,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,evidence_weight,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,filled_weight,0,,,,0,not defined in any seed
+online,critic_risk_only,online,base,rerank_p50_ms,20,6.944484368432313,6.878019158029929,7.023300876899157,0,"higher by 6.944, interval [6.878, 7.023]"
+online,critic_risk_only,online,base,rerank_p95_ms,20,8.552925667027012,8.469439218140906,8.666902305209078,0,"higher by 8.553, interval [8.469, 8.667]"
+online,critic_risk_only,online,base,write_p50_ms,20,2.9136624420061707,2.808338662434835,3.021667350840289,0,"higher by 2.914, interval [2.808, 3.022]"
+online,critic_risk_only,online,base,write_p95_ms,20,2.992901796242222,2.6597481257631443,3.2766437526152,0,"higher by 2.993, interval [2.660, 3.277]"
+online,critic_risk_only,online,base,storage_bytes,20,5350130.5,5340026.8774999995,5361232.5,0,"higher by 5,350,130, interval [5,340,027, 5,361,232]"
+online,critic_risk_only,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,success_rate,20,-0.009999999999999981,-0.013749999999999984,-0.006249999999999989,0,"lower by 0.0100, interval [-0.014, -0.0062]"
+online,vector,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,success_glossy,20,-0.020000000000000018,-0.027500000000000024,-0.012500000000000011,0,"lower by 0.020, interval [-0.028, -0.013]"
+online,vector,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,success_block_2,20,-0.03250000000000002,-0.045000000000000026,-0.020000000000000018,0,"lower by 0.033, interval [-0.045, -0.020]"
+online,vector,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,success_block_4,20,-0.007500000000000007,-0.015000000000000013,0.0,0,no difference detected
+online,vector,online,finish_rule,repeated_slips,20,0.75,0.5,1.0,0,"higher by 0.750, interval [0.500, 1.000]"
+online,vector,online,finish_rule,repeated_slips_block_4,20,0.1,0.0,0.25,0,no difference detected
+online,vector,online,finish_rule,glossy_failures,20,0.8,0.5,1.1,0,"higher by 0.800, interval [0.500, 1.100]"
+online,vector,online,finish_rule,attempts_to_recovery,20,0.1,0.025,0.2,0,"higher by 0.100, interval [0.025, 0.200]"
+online,vector,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,return_mean,20,-0.010469392847169268,-0.014417594152378109,-0.006560604445299748,0,"lower by 0.010, interval [-0.014, -0.0066]"
+online,vector,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,return_glossy,20,-0.020938785694338498,-0.028835188304756166,-0.013121208890599463,0,"lower by 0.021, interval [-0.029, -0.013]"
+online,vector,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,vector,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+online,vector,online,finish_rule,rerank_p50_ms,20,1.725241681560874,1.7103609870537184,1.74003642401658,0,"higher by 1.725, interval [1.710, 1.740]"
+online,vector,online,finish_rule,rerank_p95_ms,20,1.8340577627532184,1.80828848425881,1.860273249214515,0,"higher by 1.834, interval [1.808, 1.860]"
+online,vector,online,finish_rule,write_p50_ms,20,0.4430417204275727,0.399670590122696,0.4819797014351934,0,"higher by 0.443, interval [0.400, 0.482]"
+online,vector,online,finish_rule,write_p95_ms,20,0.3756659035570921,0.24188808404142076,0.4977326220832765,0,"higher by 0.376, interval [0.242, 0.498]"
+online,vector,online,finish_rule,storage_bytes,20,1966350.2,1962558.5750000002,1969932.7212500002,0,"higher by 1,966,350, interval [1,962,559, 1,969,933]"
+online,vector,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,success_rate,20,-0.009999999999999981,-0.013749999999999984,-0.006249999999999989,0,"lower by 0.0100, interval [-0.014, -0.0062]"
+online,flat,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,success_glossy,20,-0.020000000000000018,-0.027500000000000024,-0.012500000000000011,0,"lower by 0.020, interval [-0.028, -0.013]"
+online,flat,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,success_block_2,20,-0.03250000000000002,-0.045000000000000026,-0.020000000000000018,0,"lower by 0.033, interval [-0.045, -0.020]"
+online,flat,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,success_block_4,20,-0.007500000000000007,-0.015000000000000013,0.0,0,no difference detected
+online,flat,online,finish_rule,repeated_slips,20,0.75,0.5,1.0,0,"higher by 0.750, interval [0.500, 1.000]"
+online,flat,online,finish_rule,repeated_slips_block_4,20,0.1,0.0,0.25,0,no difference detected
+online,flat,online,finish_rule,glossy_failures,20,0.8,0.5,1.1,0,"higher by 0.800, interval [0.500, 1.100]"
+online,flat,online,finish_rule,attempts_to_recovery,20,0.1,0.025,0.2,0,"higher by 0.100, interval [0.025, 0.200]"
+online,flat,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,return_mean,20,-0.010469392847169268,-0.014417594152378109,-0.006560604445299748,0,"lower by 0.010, interval [-0.014, -0.0066]"
+online,flat,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,return_glossy,20,-0.020938785694338498,-0.028835188304756166,-0.013121208890599463,0,"lower by 0.021, interval [-0.029, -0.013]"
+online,flat,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+online,flat,online,finish_rule,rerank_p50_ms,20,1.868293760344386,1.8493827164638788,1.8877148890169337,0,"higher by 1.868, interval [1.849, 1.888]"
+online,flat,online,finish_rule,rerank_p95_ms,20,2.080088498769328,2.045187471056124,2.113007714768173,0,"higher by 2.080, interval [2.045, 2.113]"
+online,flat,online,finish_rule,write_p50_ms,20,0.28256047517061234,0.2185039545292966,0.3372694438439794,0,"higher by 0.283, interval [0.219, 0.337]"
+online,flat,online,finish_rule,write_p95_ms,20,0.3132252080831678,0.18328619946260033,0.4634583390725312,0,"higher by 0.313, interval [0.183, 0.463]"
+online,flat,online,finish_rule,storage_bytes,20,1343963.0,1339681.55875,1347890.14125,0,"higher by 1,343,963, interval [1,339,682, 1,347,890]"
+online,flat,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,success_rate,20,-0.009999999999999981,-0.013749999999999984,-0.006249999999999989,0,"lower by 0.0100, interval [-0.014, -0.0062]"
+online,graph,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,success_glossy,20,-0.020000000000000018,-0.027500000000000024,-0.012500000000000011,0,"lower by 0.020, interval [-0.028, -0.013]"
+online,graph,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,success_block_2,20,-0.03250000000000002,-0.045000000000000026,-0.020000000000000018,0,"lower by 0.033, interval [-0.045, -0.020]"
+online,graph,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,success_block_4,20,-0.007500000000000007,-0.015000000000000013,0.0,0,no difference detected
+online,graph,online,finish_rule,repeated_slips,20,0.75,0.5,1.0,0,"higher by 0.750, interval [0.500, 1.000]"
+online,graph,online,finish_rule,repeated_slips_block_4,20,0.1,0.0,0.25,0,no difference detected
+online,graph,online,finish_rule,glossy_failures,20,0.8,0.5,1.1,0,"higher by 0.800, interval [0.500, 1.100]"
+online,graph,online,finish_rule,attempts_to_recovery,20,0.1,0.025,0.2,0,"higher by 0.100, interval [0.025, 0.200]"
+online,graph,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,return_mean,20,-0.010469392847169268,-0.014417594152378109,-0.006560604445299748,0,"lower by 0.010, interval [-0.014, -0.0066]"
+online,graph,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,return_glossy,20,-0.020938785694338498,-0.028835188304756166,-0.013121208890599463,0,"lower by 0.021, interval [-0.029, -0.013]"
+online,graph,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+online,graph,online,finish_rule,rerank_p50_ms,20,6.919579324312508,6.8465143570210785,7.000925667816773,0,"higher by 6.920, interval [6.847, 7.001]"
+online,graph,online,finish_rule,rerank_p95_ms,20,8.63456952269189,8.485482171119656,8.854989550774917,0,"higher by 8.635, interval [8.485, 8.855]"
+online,graph,online,finish_rule,write_p50_ms,20,2.3917042766697705,2.335918481112458,2.450138854328543,0,"higher by 2.392, interval [2.336, 2.450]"
+online,graph,online,finish_rule,write_p95_ms,20,2.411477410933003,2.2502446526486892,2.5586551072774455,0,"higher by 2.411, interval [2.250, 2.559]"
+online,graph,online,finish_rule,storage_bytes,20,4856283.0,4845178.62125,4867570.5625,0,"higher by 4,856,283, interval [4,845,179, 4,867,571]"
+online,graph,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,retrieval_precision,20,-0.38517578124999996,-0.386611328125,-0.38370117187499997,0,"lower by 0.385, interval [-0.387, -0.384]"
+online,graph,online,flat,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,flat,evidence_count,20,6.162812499999999,6.1392187499999995,6.18578125,0,"higher by 6.163, interval [6.139, 6.186]"
+online,graph,online,flat,evidence_weight,20,1.041117449140927e-07,1.0266743382225662e-07,1.0552635889116146e-07,0,"higher by 0.00000010, interval [0.00000010, 0.00000011]"
+online,graph,online,flat,filled_weight,20,1.041117449529505e-07,1.0266743373232856e-07,1.0552635897081997e-07,0,"higher by 0.00000010, interval [0.00000010, 0.00000011]"
+online,graph,online,flat,rerank_p50_ms,20,5.051285563968122,4.988344031153247,5.127641745493747,0,"higher by 5.051, interval [4.988, 5.128]"
+online,graph,online,flat,rerank_p95_ms,20,6.554481023922563,6.42681574675953,6.755465879075928,0,"higher by 6.554, interval [6.427, 6.755]"
+online,graph,online,flat,write_p50_ms,20,2.109143801499158,2.0544571123900823,2.172911039669998,0,"higher by 2.109, interval [2.054, 2.173]"
+online,graph,online,flat,write_p95_ms,20,2.098252202849835,1.9358004681707826,2.261813198652817,0,"higher by 2.098, interval [1.936, 2.262]"
+online,graph,online,flat,storage_bytes,20,3512320.0,3501056.0,3524403.2,0,"higher by 3,512,320, interval [3,501,056, 3,524,403]"
+online,graph,online,flat,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,abstention_rate,20,0.0006249999999999999,0.0,0.0018749999999999995,0,no difference detected
+online,flat,online,vector,retrieval_precision,20,0.38517578124999996,0.38370117187499997,0.386611328125,0,"higher by 0.385, interval [0.384, 0.387]"
+online,flat,online,vector,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,flat,online,vector,evidence_count,20,-6.162812499999999,-6.18578125,-6.1392187499999995,0,"lower by 6.163, interval [-6.186, -6.139]"
+online,flat,online,vector,evidence_weight,20,-0.07899337088428635,-0.08470137899591006,-0.07336220061383807,0,"lower by 0.079, interval [-0.085, -0.073]"
+online,flat,online,vector,filled_weight,20,0.2744288054387095,0.27143993590304133,0.2776233172355934,0,"higher by 0.274, interval [0.271, 0.278]"
+online,flat,online,vector,rerank_p50_ms,20,0.14305207878351212,0.13178089953726158,0.15438268397701904,0,"higher by 0.143, interval [0.132, 0.154]"
+online,flat,online,vector,rerank_p95_ms,20,0.24603073601610959,0.22124977683415636,0.2696420676948038,0,"higher by 0.246, interval [0.221, 0.270]"
+online,flat,online,vector,write_p50_ms,20,-0.1604812452569604,-0.20866161095909774,-0.11847906338516623,0,"lower by 0.160, interval [-0.209, -0.118]"
+online,flat,online,vector,write_p95_ms,20,-0.06244069547392437,-0.17369511403376223,0.05898523534415277,0,no difference detected
+online,flat,online,vector,storage_bytes,20,-622387.2,-623820.8,-620953.6,0,"lower by 622,387, interval [-623,821, -620,954]"
+online,flat,online,vector,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,abstention_rate,20,0.0006249999999999999,0.0,0.0018749999999999995,0,no difference detected
+online,graph,online,vector,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,graph,online,vector,evidence_weight,20,-0.07899326677254144,-0.08470127444396079,-0.07336209665530719,0,"lower by 0.079, interval [-0.085, -0.073]"
+online,graph,online,vector,filled_weight,20,0.27442890955045446,0.2714400407637726,0.2776234204371206,0,"higher by 0.274, interval [0.271, 0.278]"
+online,graph,online,vector,rerank_p50_ms,20,5.194337642751634,5.132567519613076,5.265969093306921,0,"higher by 5.194, interval [5.133, 5.266]"
+online,graph,online,vector,rerank_p95_ms,20,6.800511759938672,6.667172445653705,7.008558252215153,0,"higher by 6.801, interval [6.667, 7.009]"
+online,graph,online,vector,write_p50_ms,20,1.9486625562421978,1.8974144596722908,1.997963830945082,0,"higher by 1.949, interval [1.897, 1.998]"
+online,graph,online,vector,write_p95_ms,20,2.035811507375911,1.911323359934613,2.1725722227420188,0,"higher by 2.036, interval [1.911, 2.173]"
+online,graph,online,vector,storage_bytes,20,2889932.8,2878464.0,2902021.12,0,"higher by 2,889,933, interval [2,878,464, 2,902,021]"
+online,graph,online,vector,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,success_rate,20,0.00874999999999998,0.004374999999999985,0.01312499999999998,0,"higher by 0.0087, interval [0.0044, 0.013]"
+online,no_finish,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,success_glossy,20,0.017500000000000016,0.008750000000000008,0.026250000000000023,0,"higher by 0.018, interval [0.0088, 0.026]"
+online,no_finish,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,success_block_2,20,0.027500000000000024,0.012500000000000022,0.042500000000000024,0,"higher by 0.028, interval [0.013, 0.043]"
+online,no_finish,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,success_block_4,20,0.007500000000000007,0.0,0.015000000000000013,0,no difference detected
+online,no_finish,online,graph,repeated_slips,20,-0.65,-0.95,-0.35,0,"lower by 0.650, interval [-0.950, -0.350]"
+online,no_finish,online,graph,repeated_slips_block_4,20,-0.1,-0.25,0.0,0,no difference detected
+online,no_finish,online,graph,glossy_failures,20,-0.7,-1.05,-0.35,0,"lower by 0.700, interval [-1.050, -0.350]"
+online,no_finish,online,graph,attempts_to_recovery,20,-0.1,-0.2,-0.025,0,"lower by 0.100, interval [-0.200, -0.025]"
+online,no_finish,online,graph,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,return_mean,20,0.007162042729319545,0.0025845766567607117,0.011724669970414806,0,"higher by 0.0072, interval [0.0026, 0.012]"
+online,no_finish,online,graph,return_matte,20,-0.004014374999999998,-0.00403575,-0.003987371874999978,0,"lower by 0.0040, interval [-0.0040, -0.0040]"
+online,no_finish,online,graph,return_glossy,20,0.01833846045863909,0.009154089115671034,0.02747353439049623,0,"higher by 0.018, interval [0.0092, 0.027]"
+online,no_finish,online,graph,steps_matte,20,40.14375,39.873718749999995,40.3575,0,"higher by 40.144, interval [39.874, 40.358]"
+online,no_finish,online,graph,override_rate,20,0.5075,0.50125,0.5131249999999998,0,"higher by 0.507, interval [0.501, 0.513]"
+online,no_finish,online,graph,correct_override_rate,20,-0.5,-0.5,-0.5,1,"lower by 0.500, interval [-0.500, -0.500]"
+online,no_finish,online,graph,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,false_veto_rate,20,0.9974999999999999,0.9924999999999999,1.0,0,"higher by 0.997, interval [0.992, 1.000]"
+online,no_finish,online,graph,abstention_rate,20,-0.009375000000000003,-0.013750000000000002,-0.005625,0,"lower by 0.0094, interval [-0.014, -0.0056]"
+online,no_finish,online,graph,retrieval_precision,20,-0.11078450520833331,-0.11272469075520831,-0.10868473307291668,0,"lower by 0.111, interval [-0.113, -0.109]"
+online,no_finish,online,graph,failure_recall,20,-0.003272082527401676,-0.00981624758220503,0.0,0,no difference detected
+online,no_finish,online,graph,success_recall,20,-0.25317136635262816,-0.25635866766961274,-0.24992293204182045,0,"lower by 0.253, interval [-0.256, -0.250]"
+online,no_finish,online,graph,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_finish,online,graph,evidence_weight,20,1.5661889383594318,1.5238631961111972,1.6108737773421666,0,"higher by 1.566, interval [1.524, 1.611]"
+online,no_finish,online,graph,filled_weight,20,0.5752318347896158,0.5552398625389245,0.5941492779015319,0,"higher by 0.575, interval [0.555, 0.594]"
+online,no_finish,online,graph,rerank_p50_ms,20,0.04228323232382536,-0.0480086199240759,0.11488260555779554,0,no difference detected
+online,no_finish,online,graph,rerank_p95_ms,20,0.17820614622905878,-0.0038749350642312674,0.29452937640598975,0,no difference detected
+online,no_finish,online,graph,write_p50_ms,20,0.4370010341517627,0.3908533797948621,0.4794530352228321,0,"higher by 0.437, interval [0.391, 0.479]"
+online,no_finish,online,graph,write_p95_ms,20,0.3600189834833144,0.21304304682416864,0.5147213300224394,0,"higher by 0.360, interval [0.213, 0.515]"
+online,no_finish,online,graph,storage_bytes,20,649838.75,625998.87625,672363.575,0,"higher by 649,839, interval [625,999, 672,364]"
+online,no_finish,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,success_rate,20,0.009374999999999984,0.005624999999999986,0.013124999999999987,0,"higher by 0.0094, interval [0.0056, 0.013]"
+online,no_recent_history,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,success_glossy,20,0.018750000000000017,0.01125000000000001,0.026250000000000023,0,"higher by 0.019, interval [0.011, 0.026]"
+online,no_recent_history,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,success_block_2,20,0.03000000000000002,0.017500000000000016,0.042500000000000024,0,"higher by 0.030, interval [0.018, 0.043]"
+online,no_recent_history,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,success_block_4,20,0.007500000000000007,0.0,0.015000000000000013,0,no difference detected
+online,no_recent_history,online,graph,repeated_slips,20,-0.7,-1.0,-0.45,0,"lower by 0.700, interval [-1.000, -0.450]"
+online,no_recent_history,online,graph,repeated_slips_block_4,20,-0.1,-0.25,0.0,0,no difference detected
+online,no_recent_history,online,graph,glossy_failures,20,-0.75,-1.05,-0.45,0,"lower by 0.750, interval [-1.050, -0.450]"
+online,no_recent_history,online,graph,attempts_to_recovery,20,-0.075,-0.15,0.0,0,no difference detected
+online,no_recent_history,online,graph,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,return_mean,20,0.009820267847169268,0.005870421983300648,0.01382231717896778,0,"higher by 0.0098, interval [0.0059, 0.014]"
+online,no_recent_history,online,graph,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,return_glossy,20,0.0196405356943385,0.0117408439666013,0.027644634357935495,0,"higher by 0.020, interval [0.012, 0.028]"
+online,no_recent_history,online,graph,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,override_rate,20,0.009375000000000008,0.005625000000000005,0.013125000000000012,0,"higher by 0.0094, interval [0.0056, 0.013]"
+online,no_recent_history,online,graph,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,abstention_rate,20,-0.009375000000000003,-0.013750000000000002,-0.005625,0,"lower by 0.0094, interval [-0.014, -0.0056]"
+online,no_recent_history,online,graph,retrieval_precision,20,-0.0035839843749999713,-0.005078124999999961,-0.0021484374999999833,0,"lower by 0.0036, interval [-0.0051, -0.0021]"
+online,no_recent_history,online,graph,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_recent_history,online,graph,evidence_weight,20,1.0361266292630549,0.9963121406425087,1.0782341535059796,0,"higher by 1.036, interval [0.996, 1.078]"
+online,no_recent_history,online,graph,filled_weight,20,0.02171733827516006,0.01911642821777536,0.024252928857332802,0,"higher by 0.022, interval [0.019, 0.024]"
+online,no_recent_history,online,graph,rerank_p50_ms,20,0.07167793810367584,0.023967789893504232,0.12183413142338394,0,"higher by 0.072, interval [0.024, 0.122]"
+online,no_recent_history,online,graph,rerank_p95_ms,20,-0.05991771351546031,-0.15605377912288496,0.014820660144323563,0,no difference detected
+online,no_recent_history,online,graph,write_p50_ms,20,0.04061462823301554,0.00018422404536977703,0.08117365418002008,0,"higher by 0.041, interval [0.00018, 0.081]"
+online,no_recent_history,online,graph,write_p95_ms,20,-0.011396937770769045,-0.16858845652313917,0.15081058093346636,0,no difference detected
+online,no_recent_history,online,graph,storage_bytes,20,-13606.25,-18243.111249999998,-9561.08375,0,"lower by 13,606, interval [-18,243, -9,561]"
+online,no_recent_history,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,success_rate,20,-0.460625,-0.47125000000000006,-0.45,0,"lower by 0.461, interval [-0.471, -0.450]"
+online,shuffled_memory,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,success_glossy,20,-0.92125,-0.9424999999999999,-0.9,0,"lower by 0.921, interval [-0.942, -0.900]"
+online,shuffled_memory,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,success_block_2,20,-0.915,-0.9425000000000001,-0.8825000000000001,0,"lower by 0.915, interval [-0.943, -0.883]"
+online,shuffled_memory,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,success_block_4,20,-0.9275,-0.9524999999999999,-0.9024999999999999,0,"lower by 0.927, interval [-0.952, -0.902]"
+online,shuffled_memory,online,graph,repeated_slips,20,33.55,32.0,34.95,0,"higher by 33.550, interval [32.000, 34.950]"
+online,shuffled_memory,online,graph,repeated_slips_block_4,20,16.85,16.05,17.6,0,"higher by 16.850, interval [16.050, 17.600]"
+online,shuffled_memory,online,graph,glossy_failures,20,36.85,36.0,37.7,0,"higher by 36.850, interval [36.000, 37.700]"
+online,shuffled_memory,online,graph,attempts_to_recovery,20,11.3,9.075,13.575,0,"higher by 11.300, interval [9.075, 13.575]"
+online,shuffled_memory,online,graph,recovery_censored_blocks,20,0.75,0.45,1.05,0,"higher by 0.750, interval [0.450, 1.050]"
+online,shuffled_memory,online,graph,return_mean,20,-0.4845580282815381,-0.4949112923893639,-0.4736940568626269,0,"lower by 0.485, interval [-0.495, -0.474]"
+online,shuffled_memory,online,graph,return_matte,20,-0.00026350000000001096,-0.000333378125000018,-0.00019575000000000565,0,"lower by 0.00026, interval [-0.00033, -0.00020]"
+online,shuffled_memory,online,graph,return_glossy,20,-0.9688525565630762,-0.9895427609098051,-0.947154016415891,0,"lower by 0.969, interval [-0.990, -0.947]"
+online,shuffled_memory,online,graph,steps_matte,20,2.6349999999999993,1.9574999999999974,3.333781250000001,0,"higher by 2.635, interval [1.957, 3.334]"
+online,shuffled_memory,online,graph,override_rate,20,-0.16999999999999998,-0.196875,-0.14125,0,"lower by 0.170, interval [-0.197, -0.141]"
+online,shuffled_memory,online,graph,correct_override_rate,20,-0.910881744277833,-0.9373425118320579,-0.8838602738549421,0,"lower by 0.911, interval [-0.937, -0.884]"
+online,shuffled_memory,online,graph,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,false_veto_rate,20,0.34625000000000006,0.30374999999999996,0.39125,0,"higher by 0.346, interval [0.304, 0.391]"
+online,shuffled_memory,online,graph,abstention_rate,20,0.180625,0.15812500000000002,0.20375000000000001,0,"higher by 0.181, interval [0.158, 0.204]"
+online,shuffled_memory,online,graph,retrieval_precision,20,0.07318359375000001,0.06567358398437503,0.081562744140625,0,"higher by 0.073, interval [0.066, 0.082]"
+online,shuffled_memory,online,graph,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,shuffled_memory,online,graph,evidence_weight,20,0.0033354109169334567,-0.0834150538299658,0.0988620871702287,0,no difference detected
+online,shuffled_memory,online,graph,filled_weight,20,0.014180975834478476,0.0055343225272581125,0.02414093831734645,0,"higher by 0.014, interval [0.0055, 0.024]"
+online,shuffled_memory,online,graph,rerank_p50_ms,20,6.788817641790956,6.672990689112339,6.931042218056973,0,"higher by 6.789, interval [6.673, 6.931]"
+online,shuffled_memory,online,graph,rerank_p95_ms,20,9.639514744048938,9.495269836304942,9.76563812114182,0,"higher by 9.640, interval [9.495, 9.766]"
+online,shuffled_memory,online,graph,write_p50_ms,20,0.09395413799211383,-0.013160600501578301,0.20794090145500368,0,no difference detected
+online,shuffled_memory,online,graph,write_p95_ms,20,0.25912523618899275,0.06061837763991198,0.4581320571014656,0,"higher by 0.259, interval [0.061, 0.458]"
+online,shuffled_memory,online,graph,storage_bytes,20,32317.6,-2138.8037499999996,69582.5525,0,no difference detected
+online,shuffled_memory,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,success_rate,20,-0.4900000000000001,-0.49375,-0.48625000000000007,0,"lower by 0.490, interval [-0.494, -0.486]"
+online,no_calibration,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,success_glossy,20,-0.9800000000000002,-0.9875,-0.9725000000000001,0,"lower by 0.980, interval [-0.988, -0.973]"
+online,no_calibration,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,success_block_2,20,-0.9674999999999999,-0.9799999999999999,-0.9549999999999998,0,"lower by 0.967, interval [-0.980, -0.955]"
+online,no_calibration,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,success_block_4,20,-0.9925,-1.0,-0.985,0,"lower by 0.993, interval [-1.000, -0.985]"
+online,no_calibration,online,graph,repeated_slips,20,36.15,35.25,36.95,0,"higher by 36.150, interval [35.250, 36.950]"
+online,no_calibration,online,graph,repeated_slips_block_4,20,18.8,18.35,19.2,0,"higher by 18.800, interval [18.350, 19.200]"
+online,no_calibration,online,graph,glossy_failures,20,39.2,38.9,39.5,0,"higher by 39.200, interval [38.900, 39.500]"
+online,no_calibration,online,graph,attempts_to_recovery,20,19.9,19.8,19.975,0,"higher by 19.900, interval [19.800, 19.975]"
+online,no_calibration,online,graph,recovery_censored_blocks,20,2.0,2.0,2.0,1,"higher by 2.000, interval [2.000, 2.000]"
+online,no_calibration,online,graph,return_mean,20,-0.5126598144166647,-0.516280254661825,-0.5090572216739944,0,"lower by 0.513, interval [-0.516, -0.509]"
+online,no_calibration,online,graph,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,return_glossy,20,-1.0253196288333295,-1.03256050932365,-1.018114443347989,0,"lower by 1.025, interval [-1.033, -1.018]"
+online,no_calibration,online,graph,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,override_rate,20,-0.4900000000000001,-0.49375,-0.48625000000000007,0,"lower by 0.490, interval [-0.494, -0.486]"
+online,no_calibration,online,graph,correct_override_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,graph,harmful_override_rate,0,,,,0,not defined in any seed
+online,no_calibration,online,graph,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,abstention_rate,20,0.1775,0.169375,0.18625,0,"higher by 0.177, interval [0.169, 0.186]"
+online,no_calibration,online,graph,retrieval_precision,20,0.2662946623688812,0.2648200529938812,0.26773020924388125,0,"higher by 0.266, interval [0.265, 0.268]"
+online,no_calibration,online,graph,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,no_calibration,online,graph,evidence_count,20,-12.425,-12.425,-12.425,1,"lower by 12.425, interval [-12.425, -12.425]"
+online,no_calibration,online,graph,evidence_weight,20,-3.460603787522725,-3.51279994905042,-3.4110704988597345,0,"lower by 3.461, interval [-3.513, -3.411]"
+online,no_calibration,online,graph,filled_weight,20,-0.09233691706019578,-0.09525237627021006,-0.08948038461802488,0,"lower by 0.092, interval [-0.095, -0.089]"
+online,no_calibration,online,graph,rerank_p50_ms,20,-5.386289593297988,-5.457607382850256,-5.321498346165754,0,"lower by 5.386, interval [-5.458, -5.321]"
+online,no_calibration,online,graph,rerank_p95_ms,20,-6.098184322472662,-6.304122899455251,-5.958497407642426,0,"lower by 6.098, interval [-6.304, -5.958]"
+online,no_calibration,online,graph,write_p50_ms,20,-2.1803405950777233,-2.267007408954669,-2.098095423716586,0,"lower by 2.180, interval [-2.267, -2.098]"
+online,no_calibration,online,graph,write_p95_ms,20,-2.247423073276878,-2.550448820256861,-1.8867863411142032,0,"lower by 2.247, interval [-2.550, -1.887]"
+online,no_calibration,online,graph,storage_bytes,20,-5595881.75,-5608742.45125,-5584401.850000001,0,"lower by 5,595,882, interval [-5,608,742, -5,584,402]"
+online,no_calibration,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,evidence_weight,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,filled_weight,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_return_only,online,graph,rerank_p50_ms,20,0.01582183176651597,-0.04563322407193482,0.07684506796067578,0,no difference detected
+online,critic_return_only,online,graph,rerank_p95_ms,20,-0.06017146632075301,-0.2465920050453855,0.07006908452603927,0,no difference detected
+online,critic_return_only,online,graph,write_p50_ms,20,0.06089067319408059,-0.02487674733856693,0.16069050558144218,0,no difference detected
+online,critic_return_only,online,graph,write_p95_ms,20,0.053609603783115745,-0.21086861882940852,0.33219166006892936,0,no difference detected
+online,critic_return_only,online,graph,storage_bytes,20,1843.2,409.6,3276.8,0,"higher by 1,843, interval [409.600, 3,277]"
+online,critic_return_only,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,evidence_weight,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,filled_weight,20,0.0,0.0,0.0,1,identical in all 20 seeds
+online,critic_risk_only,online,graph,rerank_p50_ms,20,0.02082384889945388,-0.02949934307252988,0.07239314581966025,0,no difference detected
+online,critic_risk_only,online,graph,rerank_p95_ms,20,-0.07686090888455484,-0.1957941111468239,0.02024250393151302,0,no difference detected
+online,critic_risk_only,online,graph,write_p50_ms,20,0.06933119148015976,-0.03646609460702166,0.1779310996062122,0,no difference detected
+online,critic_risk_only,online,graph,write_p95_ms,20,0.05237468867562698,-0.18841210810933262,0.28970742828096246,0,no difference detected
+online,critic_risk_only,online,graph,storage_bytes,20,-11059.2,-13312.0,-8806.4,0,"lower by 11,059, interval [-13,312, -8,806]"
+online,critic_risk_only,online,graph,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,success_rate,20,0.5,0.5,0.5,1,"higher by 0.500, interval [0.500, 0.500]"
+frozen,vector,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,success_glossy,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,vector,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,success_block_2,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,vector,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,vector,online,base,repeated_slips,20,-37.9,-38.65,-37.05,0,"lower by 37.900, interval [-38.650, -37.050]"
+frozen,vector,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+frozen,vector,online,base,glossy_failures,20,-40.0,-40.0,-40.0,1,"lower by 40.000, interval [-40.000, -40.000]"
+frozen,vector,online,base,attempts_to_recovery,20,-20.0,-20.0,-20.0,1,"lower by 20.000, interval [-20.000, -20.000]"
+frozen,vector,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+frozen,vector,online,base,return_mean,20,0.5231292072638343,0.5222787995072657,0.5240943657575361,0,"higher by 0.523, interval [0.522, 0.524]"
+frozen,vector,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,return_glossy,20,1.0462584145276683,1.0445575990145315,1.0481887315150722,0,"higher by 1.046, interval [1.045, 1.048]"
+frozen,vector,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,base,override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,base,correct_override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,base,false_veto_rate,0,,,,0,not defined in any seed
+frozen,vector,online,base,abstention_rate,0,,,,0,not defined in any seed
+frozen,vector,online,base,retrieval_precision,0,,,,0,not defined in any seed
+frozen,vector,online,base,failure_recall,0,,,,0,not defined in any seed
+frozen,vector,online,base,success_recall,0,,,,0,not defined in any seed
+frozen,vector,online,base,evidence_count,0,,,,0,not defined in any seed
+frozen,vector,online,base,evidence_weight,0,,,,0,not defined in any seed
+frozen,vector,online,base,filled_weight,0,,,,0,not defined in any seed
+frozen,vector,online,base,rerank_p50_ms,20,2.611314575187862,2.5933758792234585,2.6293818568228744,0,"higher by 2.611, interval [2.593, 2.629]"
+frozen,vector,online,base,rerank_p95_ms,20,2.789591799955815,2.7095097253040876,2.8956105895340443,0,"higher by 2.790, interval [2.710, 2.896]"
+frozen,vector,online,base,write_p50_ms,20,0.5626407102681696,0.4750655751558952,0.6495917870779522,0,"higher by 0.563, interval [0.475, 0.650]"
+frozen,vector,online,base,write_p95_ms,20,0.5781874270178375,0.3023664573265702,0.8114341596083248,0,"higher by 0.578, interval [0.302, 0.811]"
+frozen,vector,online,base,storage_bytes,20,519046.65,516198.7425,521838.93375,0,"higher by 519,047, interval [516,199, 521,839]"
+frozen,vector,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,success_rate,20,0.5,0.5,0.5,1,"higher by 0.500, interval [0.500, 0.500]"
+frozen,flat,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,success_glossy,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,flat,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,success_block_2,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,flat,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,flat,online,base,repeated_slips,20,-37.9,-38.65,-37.05,0,"lower by 37.900, interval [-38.650, -37.050]"
+frozen,flat,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+frozen,flat,online,base,glossy_failures,20,-40.0,-40.0,-40.0,1,"lower by 40.000, interval [-40.000, -40.000]"
+frozen,flat,online,base,attempts_to_recovery,20,-20.0,-20.0,-20.0,1,"lower by 20.000, interval [-20.000, -20.000]"
+frozen,flat,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+frozen,flat,online,base,return_mean,20,0.5231292072638343,0.5222787995072657,0.5240943657575361,0,"higher by 0.523, interval [0.522, 0.524]"
+frozen,flat,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,return_glossy,20,1.0462584145276683,1.0445575990145315,1.0481887315150722,0,"higher by 1.046, interval [1.045, 1.048]"
+frozen,flat,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,base,override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,base,correct_override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,base,false_veto_rate,0,,,,0,not defined in any seed
+frozen,flat,online,base,abstention_rate,0,,,,0,not defined in any seed
+frozen,flat,online,base,retrieval_precision,0,,,,0,not defined in any seed
+frozen,flat,online,base,failure_recall,0,,,,0,not defined in any seed
+frozen,flat,online,base,success_recall,0,,,,0,not defined in any seed
+frozen,flat,online,base,evidence_count,0,,,,0,not defined in any seed
+frozen,flat,online,base,evidence_weight,0,,,,0,not defined in any seed
+frozen,flat,online,base,filled_weight,0,,,,0,not defined in any seed
+frozen,flat,online,base,rerank_p50_ms,20,3.208583313971758,3.1806640996364877,3.238001363351941,0,"higher by 3.209, interval [3.181, 3.238]"
+frozen,flat,online,base,rerank_p95_ms,20,3.557714691851288,3.5187829284986947,3.59731323341839,0,"higher by 3.558, interval [3.519, 3.597]"
+frozen,flat,online,base,write_p50_ms,20,0.5312874331139028,0.4359331770683639,0.6265084203914739,0,"higher by 0.531, interval [0.436, 0.627]"
+frozen,flat,online,base,write_p95_ms,20,0.5230036121793091,0.22976521059172236,0.7839687002124263,0,"higher by 0.523, interval [0.230, 0.784]"
+frozen,flat,online,base,storage_bytes,20,539117.05,536004.89125,542090.50375,0,"higher by 539,117, interval [536,005, 542,091]"
+frozen,flat,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,success_rate,20,0.5,0.5,0.5,1,"higher by 0.500, interval [0.500, 0.500]"
+frozen,graph,online,base,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,success_glossy,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,graph,online,base,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,success_block_2,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,graph,online,base,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,success_block_4,20,1.0,1.0,1.0,1,"higher by 1.000, interval [1.000, 1.000]"
+frozen,graph,online,base,repeated_slips,20,-37.9,-38.65,-37.05,0,"lower by 37.900, interval [-38.650, -37.050]"
+frozen,graph,online,base,repeated_slips_block_4,20,-18.9,-19.25,-18.55,0,"lower by 18.900, interval [-19.250, -18.550]"
+frozen,graph,online,base,glossy_failures,20,-40.0,-40.0,-40.0,1,"lower by 40.000, interval [-40.000, -40.000]"
+frozen,graph,online,base,attempts_to_recovery,20,-20.0,-20.0,-20.0,1,"lower by 20.000, interval [-20.000, -20.000]"
+frozen,graph,online,base,recovery_censored_blocks,20,-2.0,-2.0,-2.0,1,"lower by 2.000, interval [-2.000, -2.000]"
+frozen,graph,online,base,return_mean,20,0.5231292072638343,0.5222787995072657,0.5240943657575361,0,"higher by 0.523, interval [0.522, 0.524]"
+frozen,graph,online,base,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,return_glossy,20,1.0462584145276683,1.0445575990145315,1.0481887315150722,0,"higher by 1.046, interval [1.045, 1.048]"
+frozen,graph,online,base,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,base,override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,base,correct_override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,base,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,base,false_veto_rate,0,,,,0,not defined in any seed
+frozen,graph,online,base,abstention_rate,0,,,,0,not defined in any seed
+frozen,graph,online,base,retrieval_precision,0,,,,0,not defined in any seed
+frozen,graph,online,base,failure_recall,0,,,,0,not defined in any seed
+frozen,graph,online,base,success_recall,0,,,,0,not defined in any seed
+frozen,graph,online,base,evidence_count,0,,,,0,not defined in any seed
+frozen,graph,online,base,evidence_weight,0,,,,0,not defined in any seed
+frozen,graph,online,base,filled_weight,0,,,,0,not defined in any seed
+frozen,graph,online,base,rerank_p50_ms,20,19.23621988389641,19.187116794346366,19.284398991439957,0,"higher by 19.236, interval [19.187, 19.284]"
+frozen,graph,online,base,rerank_p95_ms,20,21.06152086984366,20.377771343541095,21.84191737289074,0,"higher by 21.062, interval [20.378, 21.842]"
+frozen,graph,online,base,write_p50_ms,20,4.100343817844987,3.9962022268446162,4.2104271714924835,0,"higher by 4.100, interval [3.996, 4.210]"
+frozen,graph,online,base,write_p95_ms,20,4.590560782235115,4.310176171420607,4.85857048735488,0,"higher by 4.591, interval [4.310, 4.859]"
+frozen,graph,online,base,storage_bytes,20,4554016.25,4549674.92375,4558352.315,0,"higher by 4,554,016, interval [4,549,675, 4,558,352]"
+frozen,graph,online,base,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,vector,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+frozen,vector,online,finish_rule,rerank_p50_ms,20,2.6072333799675107,2.5887768928078003,2.625649733818136,0,"higher by 2.607, interval [2.589, 2.626]"
+frozen,vector,online,finish_rule,rerank_p95_ms,20,2.794374746736139,2.715183692460414,2.8962369166547433,0,"higher by 2.794, interval [2.715, 2.896]"
+frozen,vector,online,finish_rule,write_p50_ms,20,0.11001373641192913,0.005973099032416942,0.20929553691530597,0,"higher by 0.110, interval [0.0060, 0.209]"
+frozen,vector,online,finish_rule,write_p95_ms,20,0.04913773038424547,-0.1391424273606389,0.22455566190183152,0,no difference detected
+frozen,vector,online,finish_rule,storage_bytes,20,14139.95,11222.685000000001,17028.056249999998,0,"higher by 14,140, interval [11,223, 17,028]"
+frozen,vector,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+frozen,flat,online,finish_rule,rerank_p50_ms,20,3.2045021187514067,3.1763967766892165,3.2342385887750424,0,"higher by 3.205, interval [3.176, 3.234]"
+frozen,flat,online,finish_rule,rerank_p95_ms,20,3.562497638631612,3.5198762775107753,3.6054258388176095,0,"higher by 3.562, interval [3.520, 3.605]"
+frozen,flat,online,finish_rule,write_p50_ms,20,0.0786604592576623,-0.03045067220227793,0.18309955543372775,0,no difference detected
+frozen,flat,online,finish_rule,write_p95_ms,20,-0.0060460844542829404,-0.2182680783153043,0.214443425036734,0,no difference detected
+frozen,flat,online,finish_rule,storage_bytes,20,34210.35,31043.091249999998,37284.8675,0,"higher by 34,210, interval [31,043, 37,285]"
+frozen,flat,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,online,finish_rule,override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,correct_override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,harmful_override_rate,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,false_veto_rate,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,abstention_rate,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,retrieval_precision,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,failure_recall,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,success_recall,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,evidence_count,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,evidence_weight,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,filled_weight,0,,,,0,not defined in any seed
+frozen,graph,online,finish_rule,rerank_p50_ms,20,19.23213868867606,19.182857538980898,19.280818502011243,0,"higher by 19.232, interval [19.183, 19.281]"
+frozen,graph,online,finish_rule,rerank_p95_ms,20,21.066303816623982,20.376129475509508,21.851018550194564,0,"higher by 21.066, interval [20.376, 21.851]"
+frozen,graph,online,finish_rule,write_p50_ms,20,3.6477168439887464,3.5363655432593077,3.7690470486995764,0,"higher by 3.648, interval [3.536, 3.769]"
+frozen,graph,online,finish_rule,write_p95_ms,20,4.061511085601523,3.7909161653660695,4.326557815598788,0,"higher by 4.062, interval [3.791, 4.327]"
+frozen,graph,online,finish_rule,storage_bytes,20,4049109.55,4045014.9312500004,4053192.5212499998,0,"higher by 4,049,110, interval [4,045,015, 4,053,193]"
+frozen,graph,online,finish_rule,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,flat,evidence_weight,20,-0.010869622054294491,-0.011282661203959751,-0.010455640728555649,0,"lower by 0.011, interval [-0.011, -0.010]"
+frozen,graph,frozen,flat,filled_weight,20,-0.01509469596148837,-0.01541173853910552,-0.014750034385584906,0,"lower by 0.015, interval [-0.015, -0.015]"
+frozen,graph,frozen,flat,rerank_p50_ms,20,16.027636569924653,15.998890686023515,16.056653959385585,0,"higher by 16.028, interval [15.999, 16.057]"
+frozen,graph,frozen,flat,rerank_p95_ms,20,17.50380617799237,16.83771049254573,18.2761684571742,0,"higher by 17.504, interval [16.838, 18.276]"
+frozen,graph,frozen,flat,write_p50_ms,20,3.569056384731084,3.5246924238163047,3.61632728978293,0,"higher by 3.569, interval [3.525, 3.616]"
+frozen,graph,frozen,flat,write_p95_ms,20,4.067557170055806,3.8811153588467264,4.284624362335306,0,"higher by 4.068, interval [3.881, 4.285]"
+frozen,graph,frozen,flat,storage_bytes,20,4014899.2,4012032.0,4017971.2,0,"higher by 4,014,899, interval [4,012,032, 4,017,971]"
+frozen,graph,frozen,flat,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,flat,frozen,vector,evidence_weight,20,-0.46573403916352196,-0.4811448364976665,-0.4514352121752805,0,"lower by 0.466, interval [-0.481, -0.451]"
+frozen,flat,frozen,vector,filled_weight,20,1.2395110308997064,1.2341259690993085,1.2448147423333573,0,"higher by 1.240, interval [1.234, 1.245]"
+frozen,flat,frozen,vector,rerank_p50_ms,20,0.597268738783896,0.5762163308099844,0.6181387917604297,0,"higher by 0.597, interval [0.576, 0.618]"
+frozen,flat,frozen,vector,rerank_p95_ms,20,0.768122891895473,0.6555427331186366,0.8573624839482363,0,"higher by 0.768, interval [0.656, 0.857]"
+frozen,flat,frozen,vector,write_p50_ms,20,-0.031353277154266834,-0.08357682934729382,0.01669149030931294,0,no difference detected
+frozen,flat,frozen,vector,write_p95_ms,20,-0.05518381483852841,-0.23865644901525213,0.12789504360989706,0,no difference detected
+frozen,flat,frozen,vector,storage_bytes,20,20070.4,19456.0,20480.0,0,"higher by 20,070, interval [19,456, 20,480]"
+frozen,flat,frozen,vector,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_block_1,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_block_2,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_block_3,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,repeated_slips,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,repeated_slips_block_4,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,glossy_failures,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,attempts_to_recovery,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,recovery_censored_blocks,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,return_mean,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,return_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,return_glossy,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,steps_matte,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,correct_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,harmful_override_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,false_veto_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,abstention_rate,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,retrieval_precision,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,failure_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,success_recall,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,evidence_count,20,0.0,0.0,0.0,1,identical in all 20 seeds
+frozen,graph,frozen,vector,evidence_weight,20,-0.4766036612178164,-0.49214743793006904,-0.4622280416291541,0,"lower by 0.477, interval [-0.492, -0.462]"
+frozen,graph,frozen,vector,filled_weight,20,1.224416334938218,1.2189967264419073,1.2297349765206718,0,"higher by 1.224, interval [1.219, 1.230]"
+frozen,graph,frozen,vector,rerank_p50_ms,20,16.62490530870855,16.5841316600563,16.663228172110394,0,"higher by 16.625, interval [16.584, 16.663]"
+frozen,graph,frozen,vector,rerank_p95_ms,20,18.271929069887843,17.602491916331928,19.027125310763942,0,"higher by 18.272, interval [17.602, 19.027]"
+frozen,graph,frozen,vector,write_p50_ms,20,3.5377031075768173,3.469142640242353,3.6060549336252734,0,"higher by 3.538, interval [3.469, 3.606]"
+frozen,graph,frozen,vector,write_p95_ms,20,4.012373355217277,3.766852634347741,4.271772734675322,0,"higher by 4.012, interval [3.767, 4.272]"
+frozen,graph,frozen,vector,storage_bytes,20,4034969.6,4032307.2,4038041.6,0,"higher by 4,034,970, interval [4,032,307, 4,038,042]"
+frozen,graph,frozen,vector,audit_completeness,20,0.0,0.0,0.0,1,identical in all 20 seeds

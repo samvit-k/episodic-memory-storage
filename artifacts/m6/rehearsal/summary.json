@@ -1,0 +1,71 @@
+{
+ "schema_version": 1,
+ "passed": true,
+ "problems": [],
+ "identity": {
+  "schema_version": 1,
+  "commit": "2af286c51fe5b4d500d2373007d3ee3de54166b9",
+  "versions": {
+   "python": "3.11.16",
+   "sqlite": "3.53.1",
+   "episodic-memory": "0.1.0",
+   "numpy": "1.26.4",
+   "robosuite": "1.5.2",
+   "mujoco": "3.3.0",
+   "platform": "Darwin-arm64"
+  },
+  "config_sha256": "0dedbeeabf7fa7fbb2451e69c06134a9a6beb7bef2d2a5bf8d5ba5a8977b589d",
+  "preregistration_sha256": "3514c51deae20215fc50dcf7b290adbdfdb8670b74fc7b9a3dc453d76cb372c7",
+  "regimes_sha256": "f2b2378a116f1be7ad8f517ee3412556ebc00efa93b401b1ed46d7e69376fc33",
+  "frozen_store_sha256": "f08b894ed9fab72191da9fe5bfc3e31d915e02214491e01275a5f06ed52dc96a",
+  "source_sha256": "720fb0c297f1f5effabe39d9c4b4a4ce6e0b4f8e9ef490cab2f1d1dc71802ffd",
+  "started_at": "2026-12-29T02:59:26.692970+00:00"
+ },
+ "run_sha256": "ef8b3e9792ff6114ae7e3e0e6bfb2d8eb4b8318fe15cb79173b1806d2209bf28",
+ "seed": 1040,
+ "attempts": 1184,
+ "wall_s": 668.5907552498393,
+ "seconds_per_run": {
+  "online/base": 25.34925941703841,
+  "online/finish_rule": 49.621366708073765,
+  "online/vector": 49.76917195785791,
+  "online/flat": 50.7389524159953,
+  "online/graph": 49.97644437523559,
+  "online/no_finish": 58.70107870781794,
+  "online/no_recent_history": 50.33706845762208,
+  "online/shuffled_memory": 28.31982395797968,
+  "online/no_calibration": 25.478529416024685,
+  "online/critic_return_only": 50.38324770890176,
+  "online/critic_risk_only": 49.96737729199231,
+  "frozen/vector": 48.960890958085656,
+  "frozen/flat": 49.02244420768693,
+  "frozen/graph": 50.687222624663264
+ },
+ "control_steps_per_s": 210.15247204172852,
+ "peak_rss_bytes": 749649920,
+ "bytes": 84224130,
+ "latency_serial": {
+  "rerank_p50_ms": 5.941083421930671,
+  "rerank_p95_ms": 19.563148263841867,
+  "write_p50_ms": 6.550957914441824,
+  "write_p95_ms": 8.398710540495813
+ },
+ "replicas_overlapped": true,
+ "replicas_with_unusable_times": [],
+ "latency_concurrent": {
+  "rerank_p50_ms": 5.825541680678725,
+  "rerank_p95_ms": 19.411177933216095,
+  "write_p50_ms": 5.858874646946788,
+  "write_p95_ms": 7.874249038286507
+ },
+ "latency_replicas_apart": null,
+ "replicas_equal": {
+  "replica-1": true,
+  "replica-2": true
+ },
+ "projection": {
+  "seeds": 20,
+  "wall_s": 13371.815104996786,
+  "bytes": 1684482600
+ }
+}
