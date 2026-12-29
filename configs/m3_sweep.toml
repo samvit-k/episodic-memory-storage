@@ -1,0 +1,55 @@
+schema_version = 1
+candidate_set_version = "lift-grasp-1"
+seeds = [1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039]
+candidates = ["standard_0", "cautious_0"]
+
+[pose]
+x_m = [-0.03, 0.03]
+y_m = [-0.03, 0.03]
+yaw_rad = [-0.7853981633974483, 0.7853981633974483]
+
+[matte]
+mass = "compiled_default"
+sliding_friction = 1.0
+
+[glossy]
+mass_kg = [0.6, 0.9, 1.2]
+sliding_friction = [0.20, 0.25, 0.30, 0.35, 0.40]
+
+[common]
+approach_height_m = 0.10
+descend_speed_m = 0.04
+lift_height_m = 0.06
+hold_steps = 20
+
+[[grasp_setting]]
+name = "A"
+standard_lift_speed_m = 0.04
+standard_dwell_steps = 4
+cautious_lift_speed_m = 0.010
+cautious_dwell_steps = 12
+
+[[grasp_setting]]
+name = "B"
+standard_lift_speed_m = 0.05
+standard_dwell_steps = 2
+cautious_lift_speed_m = 0.0075
+cautious_dwell_steps = 15
+
+[[grasp_setting]]
+name = "C"
+standard_lift_speed_m = 0.03
+standard_dwell_steps = 6
+cautious_lift_speed_m = 0.010
+cautious_dwell_steps = 12
+
+[thresholds]
+matte_standard_success_min = 0.80
+glossy_standard_success_max = 0.40
+glossy_standard_slip_share_above = 0.50
+glossy_cautious_success_min = 0.70
+matte_cautious_success_min = 0.80
+
+[selection]
+rule = "largest worst-case slack"
+ties = ["lower mass", "higher friction", "setting order A, B, C"]
