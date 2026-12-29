@@ -1,0 +1,9 @@
+# Input of examples/lift_demo.py. Paths count from the repository root.
+schema_version = 1
+experiment_id = "lift-demo"
+regimes = "configs/regimes.toml"
+output = "artifacts/demo"
+seed = 1061 # a tuning seed: the demo illustrates, it is not evidence
+attempts_per_block = 3
+variants = ["base", "graph"]
+bandwidth = 0.25
