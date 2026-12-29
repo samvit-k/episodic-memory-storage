@@ -1,0 +1,23 @@
+{
+ "schema_version": 1,
+ "command": "uv run python .pipeline/measure/m3_sweep.py --config configs/m3_sweep.toml",
+ "commit": "d84ba940fbbc26cf0ecd0df7fc3dd379a9fb40cf",
+ "versions": {
+  "python": "3.11.16",
+  "numpy": "1.26.4",
+  "mujoco": "3.3.0",
+  "robosuite": "1.5.2",
+  "platform": "Darwin-arm64"
+ },
+ "source_sha256": {
+  "src/episodic_memory/adapters/lift/env.py": "ac92ddd58cf77c9f4dc8ffddfa0e9d95708a7e45467a4ddc3ff96eab2ed5ede0",
+  "src/episodic_memory/adapters/lift/physics.py": "d9ee62ee90b00339d50988f01583afb8d47335e7bd3176199166194fe5f11fc1",
+  "src/episodic_memory/adapters/lift/executor.py": "a9cf25089e4923cae9a8587a1f38993e62a711caec33805820b6a92ae85733c0",
+  "src/episodic_memory/adapters/lift/outcome.py": "eeddfe014e711bf23c4a64611d4b0944c31219a5f3917992b693582e1191b815",
+  "src/episodic_memory/policies/scripted_grasp.py": "14b5764a1dee43cbe5695606f603c4936644994f8671d548618a63c0a0cad634",
+  ".pipeline/measure/m3_common.py": "b3adc4649c5e6a219a3799d4c73c8ba29c0b37721abea2aba1527c93a1d10932",
+  ".pipeline/measure/m3_sweep.py": "2fa04e3abd6f3ee8ececbc0721660b60ebb78cdbb4a72ab97590a7d4bd389827"
+ },
+ "config": "configs/m3_sweep.toml",
+ "config_sha256": "54f6974239fab0b475eac825e8ec4f2c7ec1eb2a97e207da087b64f3ae756579"
+}

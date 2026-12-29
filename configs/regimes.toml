@@ -1,0 +1,28 @@
+# Selected by m3_sweep.py. Hidden physics: policies must not read this file.
+schema_version = 1
+sweep_config_sha256 = "54f6974239fab0b475eac825e8ec4f2c7ec1eb2a97e207da087b64f3ae756579"
+sweep_csv_sha256 = "ac322e1a36d5c6f7a31dc8c25f51c138716807d60b522e340f5adb37cb9e32dc"
+
+[matte]
+mass = "compiled_default"
+sliding_friction = 1.0
+
+[glossy]
+mass_kg = 1.2
+sliding_friction = 0.3
+
+[grasp]
+name = "B"
+standard_lift_speed_m = 0.05
+standard_dwell_steps = 2
+cautious_lift_speed_m = 0.0075
+cautious_dwell_steps = 15
+
+[selection]
+trials_per_cell = 20
+matte_standard_successes = 20
+matte_cautious_successes = 20
+glossy_standard_successes = 0
+glossy_standard_slips = 18
+glossy_cautious_successes = 20
+slack = "1/5"
