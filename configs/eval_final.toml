@@ -1,0 +1,106 @@
+# Evaluation V1. Frozen together with .pipeline/preregistration.md before any final seed runs.
+schema_version = 1
+experiment_id = "m6"
+regimes = "configs/regimes.toml"
+preregistration = ".pipeline/preregistration.md"
+attempts_per_block = 20
+
+[seeds]
+bandwidth = [1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
+frozen_store = [1010, 1011, 1012, 1013, 1014]
+rehearsal = 1040
+final = [3000, 3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009,
+         3010, 3011, 3012, 3013, 3014, 3015, 3016, 3017, 3018, 3019]
+
+[bandwidth]
+grid = [0.25, 0.5, 0.75, 1.0, 1.5]
+min_median_support = 4.0
+# Added after selection, from artifacts/m6/bandwidth/selection.json
+value = 0.25
+selection_sha256 = "b62a2bfeea4b56a67b8429bfb69f617add5579101dbdd63612332cdcd2ef793e"
+
+[frozen_store]
+path = "artifacts/m6/frozen_store/frozen.sqlite"
+records = 320
+# Added after the build
+sha256 = "f08b894ed9fab72191da9fe5bfc3e31d915e02214491e01275a5f06ed52dc96a"
+
+[budget]
+max_evidence_records = 16
+seed_records = 8
+evidence_weight_cap = 8.0
+path_decay = 0.5
+return_weight = 0.7
+risk_weight = 0.9
+min_support = 3.0
+min_margin = 0.08
+max_conflict = 0.25
+
+[bootstrap]
+resamples = 10000
+seed = 6001
+
+[matte_check]
+max_success_loss = 0.05
+max_extra_steps = 5.0
+
+[[condition]]
+name = "base"
+tracks = ["online"]
+variant = "base"
+
+[[condition]]
+name = "finish_rule"
+tracks = ["online"]
+variant = "finish_rule"
+
+[[condition]]
+name = "vector"
+tracks = ["online", "frozen"]
+variant = "vector"
+
+[[condition]]
+name = "flat"
+tracks = ["online", "frozen"]
+variant = "flat"
+
+[[condition]]
+name = "graph"
+tracks = ["online", "frozen"]
+variant = "graph"
+
+[[condition]]
+name = "no_finish"
+tracks = ["online"]
+variant = "graph"
+drop_feature = "finish"
+
+[[condition]]
+name = "no_recent_history"
+tracks = ["online"]
+variant = "graph"
+drop_feature = "recent_history"
+
+[[condition]]
+name = "shuffled_memory"
+tracks = ["online"]
+variant = "graph"
+shuffle_outcomes = true
+
+[[condition]]
+name = "no_calibration"
+tracks = ["online"]
+variant = "graph"
+calibrated = false
+
+[[condition]]
+name = "critic_return_only"
+tracks = ["online"]
+variant = "graph"
+critic_mode = "return_only"
+
+[[condition]]
+name = "critic_risk_only"
+tracks = ["online"]
+variant = "graph"
+critic_mode = "risk_only"
